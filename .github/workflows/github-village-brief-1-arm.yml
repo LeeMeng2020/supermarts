@@ -154,7 +154,8 @@ jobs:
           if [ ! -f "$VILLAGE_OUT_FILE" ] || [ "$(stat -c%s "$VILLAGE_OUT_FILE")" -lt "$MIN_SIZE" ]; then
             echo "** Output file missing or smaller than $MIN_SIZE bytes **"
             exit 1
-            echo "? File exists and is larger than ${MIN_SIZE} bytes"
+          else
+            echo "✅ File exists and is larger than ${MIN_SIZE} bytes"
           fi
           
       # Pause for 5x seconds before retrying
