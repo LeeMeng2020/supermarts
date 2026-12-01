@@ -135,13 +135,15 @@ jobs:
         id: run-script-1
         if: steps.freshness_check.outputs.skip != 'true'
         continue-on-error: true
-        timeout-minutes: 19
+        timeout-minutes: 18
         run: |
           rm -f "$OUT_FILE"
           python -u aeon_cdp_args_040.py -c "$CATEGORIES_FILE" -o "$OUT_FILE"
           if [ ! -f "$OUT_FILE" ] || [ "$(stat -c%s "$OUT_FILE")" -lt "$MIN_SIZE" ]; then
             echo "** Output file missing or smaller than $MIN_SIZE bytes **"
             exit 1
+          else
+            echo "? File exists and is larger than ${MIN_SIZE} bytes"
           fi
 
       # Pause for 50 seconds before retrying
