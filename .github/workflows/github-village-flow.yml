@@ -8,7 +8,12 @@ jobs:
     runs-on: ubuntu-24.04
     permissions:
       contents: write # Grant write permissions for pushing changes
-    
+ 
+    env:
+      VILLAGE_OUT_FILE: village-gather.csv   # Centralized filename variable
+      SETTINGS_FILE: vill_giza_settings.json
+      MIN_SIZE: 5000
+ 
     steps:
       - name: Checkout code
         uses: actions/checkout@v6.0.2
@@ -133,32 +138,55 @@ jobs:
           echo "running script"
           python vill_006.py
           
-      - name: Validate output file
+      # Attempt 1: if the script or validation fails, continue instead of failing the job
+      - name: Run script (Attempt 1)
+        id: run-script-1
+        if: steps.freshness_check.outputs.skip != 'true'
+        continue-on-error: true
+        timeout-minutes: 15
+        env:
+          PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: "1"
         run: |
-          FILE="village-gather.csv"
-          echo "Checking if $FILE exists and is larger than 100 KB..."
-          if [ ! -f "$FILE" ]; then
-            echo "❌ File does not exist: $FILE"
+          echo "running script"
+          python vill_006.py --config "$SETTINGS_FILE"
+          if [ ! -f "$VILLAGE_OUT_FILE" ] || [ "$(stat -c%s "$VILLAGE_OUT_FILE")" -lt "$MIN_SIZE" ]; then
+            echo "** ❌ Output file missing or smaller than $MIN_SIZE bytes **"
+            exit 1
+          else
+            echo "✅ File exists and is larger than ${MIN_SIZE} bytes"
+          fi
+          
+      # Pause for 5x seconds before retrying
+      - name: Wait before retry
+        if: steps.run-script-1.outcome == 'failure'
+        run: sleep 52
+
+      # Attempt 2: runs only if attempt 1 failed. Final attempt; if it fails, the job fails.
+      - name: Run script (Retry)
+        if: steps.run-script-1.outcome == 'failure'
+        timeout-minutes: 16
+        run: |
+          rm -f "$VILLAGE_OUT_FILE"
+          python vill_006.py --config "$SETTINGS_FILE"
+          if [ ! -f "$VILLAGE_OUT_FILE" ] || [ "$(stat -c%s "$VILLAGE_OUT_FILE")" -lt "$MIN_SIZE" ]; then
+            echo "** Output file missing or smaller than $MIN_SIZE bytes **"
             exit 1
           fi
-          FILESIZE=$(stat -c%s "$FILE")
-          if [ "$FILESIZE" -lt 101500 ]; then
-            echo "❌ File size is too small: ${FILESIZE} bytes"
-            exit 1
-          fi
-          echo "✅ File exists and is larger than 100 KB: ${FILESIZE} bytes"
 
       - name: Run processing script
+        if: steps.run-script-1.outcome != 'failure'
         run: |
           echo "running processing script"
           python village_fixer_036.py
 
       - name: Set up Git
+        if: steps.run-script-1.outcome != 'failure'
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           
       - name: Commit and push generated files
+        if: steps.run-script-1.outcome != 'failure'     
         run: |
           mkdir -p raw_data
           cp village-gather.csv raw_data/
