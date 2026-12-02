@@ -173,7 +173,7 @@ jobs:
         run: |
           cp "$OUT_FILE" raw_data/
           git add "raw_data/$OUT_FILE"
-          git commit -m "Automated: Add generated Aeon 6 Alt file" || echo "No changes to commit"
+          git commit -m "Automated: Add generated Aeon 6 ARM file" || echo "No changes to commit"
           for i in 1 2 3; do
             git pull --rebase origin aeon-branch && git push origin aeon-branch && exit 0
             echo "Push attempt $i failed, retrying..."; sleep $((i * 5))
