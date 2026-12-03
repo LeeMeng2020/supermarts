@@ -131,7 +131,7 @@ jobs:
         timeout-minutes: 18
         run: |
           rm -f "$OUT_FILE"
-          python -u aeon_cdp_args_040.py -c "$CATEGORIES_FILE" -o "$OUT_FILE"
+          python -u aeon_cdp_args_041.py -c "$CATEGORIES_FILE" -o "$OUT_FILE"
           if [ ! -f "$OUT_FILE" ] || [ "$(stat -c%s "$OUT_FILE")" -lt "$MIN_SIZE" ]; then
             echo "** Output file missing or smaller than $MIN_SIZE bytes **"
             exit 1
@@ -139,7 +139,7 @@ jobs:
             echo "? File exists and is larger than ${MIN_SIZE} bytes"
           fi
 
-      # Pause for 50 seconds before retrying
+      # Pause for 5x seconds before retrying
       - name: Wait before retry
         if: steps.run-script-1.outcome == 'failure'
         run: sleep 52
@@ -150,7 +150,7 @@ jobs:
         timeout-minutes: 19
         run: |
           rm -f "$OUT_FILE"
-          python -u aeon_cdp_args_040.py -c "$CATEGORIES_FILE" -o "$OUT_FILE"
+          python -u aeon_cdp_args_041.py -c "$CATEGORIES_FILE" -o "$OUT_FILE"
           if [ ! -f "$OUT_FILE" ] || [ "$(stat -c%s "$OUT_FILE")" -lt "$MIN_SIZE" ]; then
             echo "** Output file missing or smaller than $MIN_SIZE bytes **"
             exit 1
