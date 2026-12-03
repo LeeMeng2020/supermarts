@@ -147,7 +147,7 @@ jobs:
         id: run-script-1
         if: steps.freshness_check.outputs.skip != 'true'
         continue-on-error: true
-        timeout-minutes: 11
+        timeout-minutes: 14
         run: |
           echo "running script"
           python vill_006.py --config "$SETTINGS_FILE"

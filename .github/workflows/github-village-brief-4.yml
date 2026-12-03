@@ -145,7 +145,7 @@ jobs:
         id: run-script-1
         if: steps.freshness_check.outputs.skip != 'true'
         continue-on-error: true
-        timeout-minutes: 11
+        timeout-minutes: 14
         run: |
           echo "running script"
           python vill_006.py --config "$SETTINGS_FILE"
@@ -162,7 +162,7 @@ jobs:
       # Attempt 2: runs only if attempt 1 failed. Final attempt; if it fails, the job fails.
       - name: Run script (Retry)
         if: steps.run-script-1.outcome == 'failure'
-        timeout-minutes: 13
+        timeout-minutes: 15
         run: |
           rm -f "$VILLAGE_OUT_FILE"
           python vill_006.py --config "$SETTINGS_FILE"

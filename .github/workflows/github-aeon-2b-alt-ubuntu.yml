@@ -7,6 +7,7 @@ env:
   OUT_FILE: aeon-out-part2.csv
   CATEGORIES_FILE: aeon-categories-2.txt
   MIN_SIZE: 5000
+  PY_SCRAPER: aeon_cdp_args_041.py
 
 jobs:
   setup:
@@ -128,16 +129,18 @@ jobs:
         id: run-script-1
         if: steps.freshness_check.outputs.skip != 'true'
         continue-on-error: true
-        timeout-minutes: 19
+        timeout-minutes: 18
         run: |
           rm -f "$OUT_FILE"
-          python -u aeon_cdp_args_040.py -c "$CATEGORIES_FILE" -o "$OUT_FILE"
+          python -u "$PY_SCRAPER" -c "$CATEGORIES_FILE" -o "$OUT_FILE"
           if [ ! -f "$OUT_FILE" ] || [ "$(stat -c%s "$OUT_FILE")" -lt "$MIN_SIZE" ]; then
             echo "** Output file missing or smaller than $MIN_SIZE bytes **"
             exit 1
+          else
+            echo "? File exists and is larger than ${MIN_SIZE} bytes"
           fi
 
-      # Pause for 50 seconds before retrying
+      # Pause for 5x seconds before retrying
       - name: Wait before retry
         if: steps.run-script-1.outcome == 'failure'
         run: sleep 52
@@ -148,7 +151,7 @@ jobs:
         timeout-minutes: 19
         run: |
           rm -f "$OUT_FILE"
-          python -u aeon_cdp_args_040.py -c "$CATEGORIES_FILE" -o "$OUT_FILE"
+          python -u "$PY_SCRAPER" -c "$CATEGORIES_FILE" -o "$OUT_FILE"
           if [ ! -f "$OUT_FILE" ] || [ "$(stat -c%s "$OUT_FILE")" -lt "$MIN_SIZE" ]; then
             echo "** Output file missing or smaller than $MIN_SIZE bytes **"
             exit 1
