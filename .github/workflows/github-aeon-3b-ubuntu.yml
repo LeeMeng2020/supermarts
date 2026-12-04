@@ -126,7 +126,7 @@ jobs:
       - name: Random delay
         if: steps.freshness_check.outputs.skip != 'true'
         run: |
-          DELAY=$((RANDOM % 6))   # Random number between 0 and 5
+          DELAY=$((RANDOM % 5))   # Random number between 0 and 4
           echo "Random sleep for $DELAY seconds..."
           sleep $DELAY        
 
@@ -138,7 +138,7 @@ jobs:
         timeout-minutes: 18
         run: |
           rm -f "$OUT_FILE"
-          python -u aeon_cdp_args_041.py -c "$CATEGORIES_FILE" -o "$OUT_FILE"
+          python -u "$PY_SCRAPER" -c "$CATEGORIES_FILE" -o "$OUT_FILE"
           if [ ! -f "$OUT_FILE" ] || [ "$(stat -c%s "$OUT_FILE")" -lt "$MIN_SIZE" ]; then
             echo "** Output file missing or smaller than $MIN_SIZE bytes **"
             exit 1
@@ -157,7 +157,7 @@ jobs:
         timeout-minutes: 19
         run: |
           rm -f "$OUT_FILE"
-          python -u aeon_cdp_args_041.py -c "$CATEGORIES_FILE" -o "$OUT_FILE"
+          python -u "$PY_SCRAPER" -c "$CATEGORIES_FILE" -o "$OUT_FILE"
           if [ ! -f "$OUT_FILE" ] || [ "$(stat -c%s "$OUT_FILE")" -lt "$MIN_SIZE" ]; then
             echo "** Output file missing or smaller than $MIN_SIZE bytes **"
             exit 1
