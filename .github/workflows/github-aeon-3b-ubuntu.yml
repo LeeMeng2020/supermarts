@@ -7,6 +7,7 @@ env:
   OUT_FILE: aeon-out-part3.csv
   CATEGORIES_FILE: aeon-categories-3.txt
   MIN_SIZE: 5000
+  PY_SCRAPER: aeon_cdp_args_041.py
 
 jobs:
   setup:
