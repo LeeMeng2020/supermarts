@@ -13,6 +13,7 @@ jobs:
       VILLAGE_OUT_FILE: village-brief-4.csv   # Centralized filename variable
       SETTINGS_FILE: vill_giza_brief_4_settings.json
       MIN_SIZE: 5000
+      PY_SCRAPER: vill_006.py
 
     steps:
       - name: Checkout code
@@ -150,10 +151,12 @@ jobs:
         timeout-minutes: 14
         run: |
           echo "running script"
-          python vill_006.py --config "$SETTINGS_FILE"
+          python "$PY_SCRAPER" --config "$SETTINGS_FILE"
           if [ ! -f "$VILLAGE_OUT_FILE" ] || [ "$(stat -c%s "$VILLAGE_OUT_FILE")" -lt "$MIN_SIZE" ]; then
             echo "** Output file missing or smaller than $MIN_SIZE bytes **"
             exit 1
+          else
+            echo "? File exists and is larger than ${MIN_SIZE} bytes"
           fi
           
       # Pause for 5x seconds before retrying
@@ -167,7 +170,7 @@ jobs:
         timeout-minutes: 15
         run: |
           rm -f "$VILLAGE_OUT_FILE"
-          python vill_006.py --config "$SETTINGS_FILE"
+          python "$PY_SCRAPER" --config "$SETTINGS_FILE"
           if [ ! -f "$VILLAGE_OUT_FILE" ] || [ "$(stat -c%s "$VILLAGE_OUT_FILE")" -lt "$MIN_SIZE" ]; then
             echo "** Output file missing or smaller than $MIN_SIZE bytes **"
             exit 1
