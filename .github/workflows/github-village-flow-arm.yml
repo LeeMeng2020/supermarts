@@ -11,6 +11,9 @@ jobs:
     
     env:
       VILLAGE_OUT_FILE: village-gather.csv   # Centralized filename variable
+      SETTINGS_FILE: vill_giza_settings.json
+      MIN_SIZE: 5000
+      PY_SCRAPER: vill_006.py
 
     steps:
       - name: Checkout code
