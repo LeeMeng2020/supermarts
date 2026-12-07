@@ -143,7 +143,7 @@ jobs:
       # Pause for 5x seconds before retrying
       - name: Wait before retry
         if: steps.run-script-1.outcome == 'failure'
-        run: sleep 55
+        run: sleep 52
 
       # Attempt 2: runs only if attempt 1 failed. Final attempt; if it fails, the job fails.
       - name: Run script (Retry)
