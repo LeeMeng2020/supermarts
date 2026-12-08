@@ -122,7 +122,7 @@ jobs:
 
       - name: pip install
         if: steps.freshness_check.outputs.skip != 'true'
-        run: pip install -r requirements_b.txt
+        run: python -m pip install --retries 4 --timeout 60 -r requirements_b.txt
 
       # Attempt 1: if the script or validation fails, continue instead of failing the job
       - name: Run script (Attempt 1)
@@ -137,7 +137,7 @@ jobs:
             echo "** Output file missing or smaller than $MIN_SIZE bytes **"
             exit 1
           else
-            echo "? File exists and is larger than ${MIN_SIZE} bytes"
+            echo "✅ File exists and is larger than ${MIN_SIZE} bytes"
           fi
 
       # Pause for 5x seconds before retrying

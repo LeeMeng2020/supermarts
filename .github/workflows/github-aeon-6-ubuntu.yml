@@ -122,7 +122,7 @@ jobs:
 
       - name: pip install
         if: steps.freshness_check.outputs.skip != 'true'
-        run: pip install -r requirements_b.txt
+        run: python -m pip install --retries 4 --timeout 60 -r requirements_b.txt
         
       - name: Random delay
         if: steps.freshness_check.outputs.skip != 'true'
