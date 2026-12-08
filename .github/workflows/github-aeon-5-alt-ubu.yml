@@ -129,7 +129,7 @@ jobs:
         id: run-script-1
         if: steps.freshness_check.outputs.skip != 'true'
         continue-on-error: true
-        timeout-minutes: 18
+        timeout-minutes: 17
         run: |
           rm -f "$OUT_FILE"
           python -u "$PY_SCRAPER" -c "$CATEGORIES_FILE" -o "$OUT_FILE"
@@ -137,7 +137,7 @@ jobs:
             echo "** Output file missing or smaller than $MIN_SIZE bytes **"
             exit 1
           else
-            echo "? File exists and is larger than ${MIN_SIZE} bytes"
+            echo "✅ File exists and is larger than ${MIN_SIZE} bytes"
           fi
 
       # Pause for 5x seconds before retrying
