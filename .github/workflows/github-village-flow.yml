@@ -131,16 +131,7 @@ jobs:
         if: steps.freshness_check.outputs.skip != 'true'
         run: |
           playwright install --with-deps chromium
-          
-      - name: Run script
-        timeout-minutes: 40
-        env:
-          PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: "1"
-          CHROME_BIN: /usr/bin/chromium
-        run: |
-          echo "running script"
-          python vill_006.py
-          
+                   
       # Attempt 1: if the script or validation fails, continue instead of failing the job
       - name: Run script (Attempt 1)
         id: run-script-1
