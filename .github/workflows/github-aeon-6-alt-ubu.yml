@@ -155,7 +155,7 @@ jobs:
       # Attempt 2: runs only if attempt 1 failed. Final attempt; if it fails, the job fails.
       - name: Run script (Retry)
         if: steps.run-script-1.outcome == 'failure'
-        timeout-minutes: 45
+        timeout-minutes: 46
         run: |
           rm -f "$OUT_FILE"
           python -u "$PY_SCRAPER" -c "$CATEGORIES_FILE" -o "$OUT_FILE"
