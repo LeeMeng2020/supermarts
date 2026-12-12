@@ -5,7 +5,7 @@ on:
 
 jobs:
   setup:
-    runs-on: ubuntu-slim
+    runs-on: ubuntu-24.04
     permissions:
       contents: write # Grant write permissions for pushing changes
     
@@ -146,7 +146,7 @@ jobs:
         id: run-script-1
         if: steps.freshness_check.outputs.skip != 'true'
         continue-on-error: true
-        timeout-minutes: 9
+        timeout-minutes: 10
         run: |
           echo "running script"
           python "$PY_SCRAPER" --config "$SETTINGS_FILE"
@@ -165,13 +165,15 @@ jobs:
       # Attempt 2: runs only if attempt 1 failed. Final attempt; if it fails, the job fails.
       - name: Run script (Retry)
         if: steps.run-script-1.outcome == 'failure'
-        timeout-minutes: 9
+        timeout-minutes: 20
         run: |
           rm -f "$VILLAGE_OUT_FILE"
           python "$PY_SCRAPER" --config "$SETTINGS_FILE"
           if [ ! -f "$VILLAGE_OUT_FILE" ] || [ "$(stat -c%s "$VILLAGE_OUT_FILE")" -lt "$MIN_SIZE" ]; then
-            echo "** Output file missing or smaller than $MIN_SIZE bytes **"
+            echo "** ❌ Output file missing or smaller than $MIN_SIZE bytes **"
             exit 1
+          else
+            echo "✅ File exists and is larger than ${MIN_SIZE} bytes"
           fi
 
       - name: Set up Git
