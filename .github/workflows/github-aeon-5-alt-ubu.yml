@@ -84,6 +84,7 @@ jobs:
           fi
 
       - name: Install system dependencies
+        id: install-system-dep-1
         if: steps.freshness_check.outputs.skip != 'true'
         run: |
           sudo apt update || {
