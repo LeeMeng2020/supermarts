@@ -7,7 +7,7 @@ env:
   OUT_FILE: aeon-out-part1.csv
   CATEGORIES_FILE: aeon-categories-1.txt
   MIN_SIZE: 5000
-  PY_SCRAPER: aeon_cdp_args_041.py
+  PY_SCRAPER: aeon_cdp_args_050.py
 
 jobs:
   setup:
@@ -155,6 +155,8 @@ jobs:
           if [ ! -f "$OUT_FILE" ] || [ "$(stat -c%s "$OUT_FILE")" -lt "$MIN_SIZE" ]; then
             echo "** Output file missing or smaller than $MIN_SIZE bytes **"
             exit 1
+          else
+            echo "✅ File exists and is larger than ${MIN_SIZE} bytes"
           fi
 
       - name: Set up Git
