@@ -7,7 +7,7 @@ env:
   OUT_FILE: aeon-out-part4.csv
   CATEGORIES_FILE: aeon-categories-4.txt
   MIN_SIZE: 5000
-  PY_SCRAPER: aeon_cdp_args_041.py
+  PY_SCRAPER: aeon_cdp_args_050.py
 
 jobs:
   setup:
@@ -134,10 +134,10 @@ jobs:
           rm -f "$OUT_FILE"
           python -u "$PY_SCRAPER" -c "$CATEGORIES_FILE" -o "$OUT_FILE"
           if [ ! -f "$OUT_FILE" ] || [ "$(stat -c%s "$OUT_FILE")" -lt "$MIN_SIZE" ]; then
-            echo "** Output file missing or smaller than $MIN_SIZE bytes **"
+            echo "** ❌ Output file missing or smaller than $MIN_SIZE bytes **"
             exit 1
           else
-            echo "? File exists and is larger than ${MIN_SIZE} bytes"
+            echo "✅ File exists and is larger than ${MIN_SIZE} bytes"
           fi
 
       # Pause for 5x seconds before retrying
@@ -153,8 +153,10 @@ jobs:
           rm -f "$OUT_FILE"
           python -u "$PY_SCRAPER" -c "$CATEGORIES_FILE" -o "$OUT_FILE"
           if [ ! -f "$OUT_FILE" ] || [ "$(stat -c%s "$OUT_FILE")" -lt "$MIN_SIZE" ]; then
-            echo "** Output file missing or smaller than $MIN_SIZE bytes **"
+            echo "** ❌ Output file missing or smaller than $MIN_SIZE bytes **"
             exit 1
+          else
+            echo "✅ File exists and is larger than ${MIN_SIZE} bytes"
           fi
 
       - name: Set up Git
