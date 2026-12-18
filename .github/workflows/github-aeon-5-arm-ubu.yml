@@ -7,7 +7,7 @@ env:
   OUT_FILE: aeon-out-part5.csv
   CATEGORIES_FILE: aeon-categories-5.txt
   MIN_SIZE: 5000
-  PY_SCRAPER: aeon_cdp_args_050.py
+  PY_SCRAPER: aeon_cdp_args_051.py
 
 jobs:
   setup:
@@ -125,6 +125,11 @@ jobs:
       - name: pip install
         if: steps.freshness_check.outputs.skip != 'true'
         run: pip install -r requirements_b.txt
+        
+      - name: Install Playwright deps
+        if: steps.freshness_check.outputs.skip != 'true'
+        run: |
+          playwright install --with-deps chromium
         
       - name: Random delay
         if: steps.freshness_check.outputs.skip != 'true'
