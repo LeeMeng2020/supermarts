@@ -125,6 +125,11 @@ jobs:
         if: steps.freshness_check.outputs.skip != 'true'
         run: pip install -r requirements_b.txt
         
+      - name: Install Playwright deps
+        if: steps.freshness_check.outputs.skip != 'true'
+        run: |
+          playwright install --with-deps chromium
+        
       - name: Random delay
         if: steps.freshness_check.outputs.skip != 'true'
         run: |
