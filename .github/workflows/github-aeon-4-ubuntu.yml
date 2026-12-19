@@ -32,7 +32,7 @@ jobs:
         with:
           python-version: '3.13.13'
           cache: 'pip'
-          cache-dependency-path: runner-src/requirements_b.txt
+          cache-dependency-path: runner-src/requirements.txt
 
       # Pause for 35 seconds to give GitHub's backend servers time to recover
       - name: Wait before retry
@@ -46,7 +46,7 @@ jobs:
         with:
           python-version: '3.13'
           cache: 'pip'
-          cache-dependency-path: runner-src/requirements_b.txt          
+          cache-dependency-path: runner-src/requirements.txt          
 
       - name: Check if recent file already exists
         id: freshness_check
@@ -122,7 +122,7 @@ jobs:
 
       - name: pip install
         if: steps.freshness_check.outputs.skip != 'true'
-        run: pip install -r requirements_b.txt
+        run: pip install -r requirements.txt
 
       # Attempt 1: if the script or validation fails, continue instead of failing the job
       - name: Run script (Attempt 1)
