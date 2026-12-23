@@ -7,7 +7,7 @@ env:
   OUT_FILE: aeon-out-part6.csv
   CATEGORIES_FILE: aeon-categories-6.txt
   MIN_SIZE: 5000
-  PY_SCRAPER: aeon_cdp_args_051.py
+  PY_SCRAPER: aeon_cdp_args_052.py
 
 jobs:
   setup:
@@ -150,7 +150,7 @@ jobs:
       # Pause for 5x seconds before retrying
       - name: Wait before retry
         if: steps.run-script-1.outcome == 'failure'
-        run: sleep 52
+        run: sleep 58
 
       # Attempt 2: runs only if attempt 1 failed. Final attempt; if it fails, the job fails.
       - name: Run script (Retry)
