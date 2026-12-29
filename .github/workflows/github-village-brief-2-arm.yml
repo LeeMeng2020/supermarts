@@ -153,7 +153,7 @@ jobs:
           echo "running script"
           python "$PY_SCRAPER" --config "$SETTINGS_FILE"
           if [ ! -f "$VILLAGE_OUT_FILE" ] || [ "$(stat -c%s "$VILLAGE_OUT_FILE")" -lt "$MIN_SIZE" ]; then
-            echo "** Output file missing or smaller than $MIN_SIZE bytes **"
+            echo "** ❌ Output file missing or smaller than $MIN_SIZE bytes **"
             exit 1
           else
             echo "✅ File exists and is larger than ${MIN_SIZE} bytes"
@@ -172,8 +172,10 @@ jobs:
           rm -f "$VILLAGE_OUT_FILE"
           python "$PY_SCRAPER" --config "$SETTINGS_FILE"
           if [ ! -f "$VILLAGE_OUT_FILE" ] || [ "$(stat -c%s "$VILLAGE_OUT_FILE")" -lt "$MIN_SIZE" ]; then
-            echo "** Output file missing or smaller than $MIN_SIZE bytes **"
+            echo "** ❌ Output file missing or smaller than $MIN_SIZE bytes **"
             exit 1
+          else
+            echo "✅ File exists and is larger than ${MIN_SIZE} bytes"
           fi
 
       - name: Set up Git
