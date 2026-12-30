@@ -49,6 +49,7 @@ Beverages,Brasilia Beans Espresso Supa Crema 500G,500 g,68.95,,,,https://vgg.bit
 Beverages,Brasilia Beans Guatemala 500G,500 g,68.95,,,,https://vgg.bites.com.my/collections/beverages/products/brasilia-beans-guatemala-500g,https://vgg.bites.com.my/collections/beverages
 Beverages,Brasilia Beans Italian Espresso 500G,500 g,68.95,,,,https://vgg.bites.com.my/collections/beverages/products/brasilia-beans-italian-espresso-500g,https://vgg.bites.com.my/collections/beverages
 Beverages,Brasilia Brick Espresso Supa Crema 250G,250 g,35.45,,,,https://vgg.bites.com.my/collections/beverages/products/brasilia-brick-espresso-supa-crema-250g,https://vgg.bites.com.my/collections/beverages
+Beverages,Cactus Mineral Water 2X9.5L,2x9.5 liter,21.10,,,,https://vgg.bites.com.my/collections/beverages/products/cactus-mineral-water-2x95l,https://vgg.bites.com.my/collections/beverages
 Beverages,Cadbury 3In1 Hot Chocolate 390G,390 g,21.20,21.45,0.25,1.20,https://vgg.bites.com.my/collections/beverages/products/cadbury-3in1-hot-chocolate-390g,https://vgg.bites.com.my/collections/beverages
 Beverages,Cadbury Drinking Chocolate 250G,250 g,24.20,,,,https://vgg.bites.com.my/collections/beverages/products/cadbury-drinking-chocolate-250g,https://vgg.bites.com.my/collections/beverages
 Beverages,Cadbury Drinking Chocolate Neapolitan 250G,250 g,23.90,,,,https://vgg.bites.com.my/collections/beverages/products/cadbury-drinking-chocolate-neapolitan-250g,https://vgg.bites.com.my/collections/beverages
@@ -81,8 +82,6 @@ Beverages,Drinho Mango 6X250Ml,6 x 250 ml,6.70,,,,https://vgg.bites.com.my/colle
 Beverages,Drinho Orange 6X250Ml,6 x 250 ml,6.70,,,,https://vgg.bites.com.my/collections/beverages/products/drinho-orange-6x250ml,https://vgg.bites.com.my/collections/beverages
 Beverages,Drinho Soya Bean 1L,1 liter,3.75,,,,https://vgg.bites.com.my/collections/beverages/products/drinho-soya-bean-1l,https://vgg.bites.com.my/collections/beverages
 Beverages,Dutch Lady Uht Full Cream 1L,1 liter,7.90,8.15,0.25,3.10,https://vgg.bites.com.my/collections/beverages/products/dutch-lady-uht-full-cream-1l,https://vgg.bites.com.my/collections/beverages
-Beverages,Dutch Lady Uht Full Cream 3X1L,3x1 liter,20.35,22.35,2.00,8.90,https://vgg.bites.com.my/collections/beverages/products/dutch-lady-uht-full-cream-3x1l,https://vgg.bites.com.my/collections/beverages
-Beverages,Dutch Lady Uht Low Fat 3X1L,3x1 liter,20.35,22.35,2.00,8.90,https://vgg.bites.com.my/collections/beverages/products/dutch-lady-uht-low-fat-3x1l,https://vgg.bites.com.my/collections/beverages
 Beverages,Dutch Lady Uht Low Fat 6X200Ml,6 x 200 ml,10.20,11.20,1.00,8.90,https://vgg.bites.com.my/collections/beverages/products/dutch-lady-uht-low-fat-6x200ml,https://vgg.bites.com.my/collections/beverages
 Beverages,Dutch Lady Uht Milky Frozen Choc 4X125Ml,4 x 125 ml,5.75,,,,https://vgg.bites.com.my/collections/beverages/products/dutch-lady-uht-milky-frozen-choc-4x125ml,https://vgg.bites.com.my/collections/beverages
 Beverages,Dutch Lady Uht Milky Frozen Straw 4X125Ml,4 x 125 ml,5.75,,,,https://vgg.bites.com.my/collections/beverages/products/dutch-lady-uht-milky-frozen-straw-4x125ml,https://vgg.bites.com.my/collections/beverages
@@ -93,6 +92,7 @@ Beverages,Evian Mineral Water 6X500Ml,6 x 500 ml,32.85,,,,https://vgg.bites.com.
 Beverages,Evian Natural Mineral Water 1.5L,1.5 liter,11.20,,,,https://vgg.bites.com.my/collections/beverages/products/evian-natural-mineral-water-1-5l,https://vgg.bites.com.my/collections/beverages
 Beverages,Evian Natural Mineral Water Mp 6X1.5L,6x1.5 liter,62.60,,,,https://vgg.bites.com.my/collections/beverages/products/evian-natural-mineral-water-mp-6x15l,https://vgg.bites.com.my/collections/beverages
 Beverages,F&N Grape Can 325Ml,325 ml,1.80,,,,https://vgg.bites.com.my/collections/beverages/products/fn-grape-can-325ml,https://vgg.bites.com.my/collections/beverages
+Beverages,F&N Ice Cream Soda 325Ml,325 ml,1.80,,,,https://vgg.bites.com.my/collections/beverages/products/fn-ice-cream-soda-325ml,https://vgg.bites.com.my/collections/beverages
 Beverages,F&N Ice Cream Soda 500Ml,500 ml,2.30,,,,https://vgg.bites.com.my/collections/beverages/products/fn-ice-cream-soda-500ml,https://vgg.bites.com.my/collections/beverages
 Beverages,Fruit Tree Fresh Mangosteen & Pomegranate Nsa 1L,1 liter,7.55,,,,https://vgg.bites.com.my/collections/beverages/products/fruit-tree-fresh-mangosteen-pomegranate-nsa-1l,https://vgg.bites.com.my/collections/beverages
 Beverages,Hansung Citron Honey Tea 1150G,1150 g,45.45,,,,https://vgg.bites.com.my/collections/beverages/products/hansung-citron-honey-tea-1150g,https://vgg.bites.com.my/collections/beverages
@@ -1679,13 +1679,11 @@ Fridge,Yeos Immuno Soy Chocolate 1L,1 liter,3.19,4.90,1.71,34.90,https://vgg.bit
 Fridge,Yeos Immuno Soy Milk 1L,1 liter,3.19,4.90,1.71,34.90,https://vgg.bites.com.my/collections/fridge/products/yeos-immuno-soy-milk-1l,https://vgg.bites.com.my/collections/fridge
 Groceries,100 Plus Lemon Lime 325Ml,325 ml,1.85,,,,https://vgg.bites.com.my/collections/groceries/products/100-plus-lemon-lime-325ml,https://vgg.bites.com.my/collections/groceries
 Groceries,7Days Butter Croissant 60G,60 g,1.90,,,,https://vgg.bites.com.my/collections/groceries/products/7days-butter-croissant-60g,https://vgg.bites.com.my/collections/groceries
-Groceries,7Days Vanila Croissant 60G,60 g,1.90,,,,https://vgg.bites.com.my/collections/groceries/products/7days-vanila-croissant-60g,https://vgg.bites.com.my/collections/groceries
 Groceries,7Up Revive 1.5L,1.5 liter,4.70,,,,https://vgg.bites.com.my/collections/groceries/products/7up-revive-1-5l,https://vgg.bites.com.my/collections/groceries
 Groceries,A&W Sarsaparilla 1.5L,1.5 liter,4.50,,,,https://vgg.bites.com.my/collections/groceries/products/aw-sarsaparilla-15l,https://vgg.bites.com.my/collections/groceries
 Groceries,A&W Sarsaparilla 500Ml,500 ml,2.40,,,,https://vgg.bites.com.my/collections/groceries/products/aw-sarsaparilla-500ml,https://vgg.bites.com.my/collections/groceries
 Groceries,A-Ok Strong White Bread Flour 900G,900 g,9.75,,,,https://vgg.bites.com.my/collections/groceries/products/a-ok-strong-white-bread-flour-900g,https://vgg.bites.com.my/collections/groceries
 Groceries,A1 Bak Kut Teh Spices 35,,11.40,,,,https://vgg.bites.com.my/collections/groceries/products/a1-bak-kut-teh-spices-35,https://vgg.bites.com.my/collections/groceries
-Groceries,A1 Vegetarian Spice Soup 40Gm,40 g,12.10,,,,https://vgg.bites.com.my/collections/groceries/products/a1-vegetarian-spice-soup-40gm,https://vgg.bites.com.my/collections/groceries
 Groceries,Adabi Asam Jawa Xtra 200G,200 g,5.10,,,,https://vgg.bites.com.my/collections/groceries/products/adabi-asam-jawa-xtra-200g,https://vgg.bites.com.my/collections/groceries
 Groceries,Adabi Kari Daging 250G,250 g,7.25,,,,https://vgg.bites.com.my/collections/groceries/products/adabi-kari-daging-250g,https://vgg.bites.com.my/collections/groceries
 Groceries,Adabi Kari Ikan 250G,250 g,7.50,,,,https://vgg.bites.com.my/collections/groceries/products/adabi-kari-ikan-250g,https://vgg.bites.com.my/collections/groceries
@@ -1716,10 +1714,8 @@ Groceries,Ahmad Tea Lemon&Lime 20X40G,20 x 40 g,14.15,,,,https://vgg.bites.com.m
 Groceries,Ahmad Tea Peach&Passion 20X40G,20 x 40 g,14.15,,,,https://vgg.bites.com.my/collections/groceries/products/ahmad-tea-peach-passion-20x40g,https://vgg.bites.com.my/collections/groceries
 Groceries,Ahmad Tea Peppermint&Lemon 20S,20 pcs,13.00,,,,https://vgg.bites.com.my/collections/groceries/products/ahmad-tea-peppermintlemon-20s,https://vgg.bites.com.my/collections/groceries
 Groceries,Alicafe T/A Ginseng 5In1 Original 30G,30 g,19.70,,,,https://vgg.bites.com.my/collections/groceries/products/alicafe-t-a-ginseng-5in1-original-30g,https://vgg.bites.com.my/collections/groceries
-Groceries,Anchor Wheat Flour 1Kg,1 kg,3.90,,,,https://vgg.bites.com.my/collections/groceries/products/anchor-wheat-flour-1kg,https://vgg.bites.com.my/collections/groceries
 Groceries,Angel Kicap Pekat 370Ml,370 ml,7.60,,,,https://vgg.bites.com.my/collections/groceries/products/angel-kicap-pekat-370ml,https://vgg.bites.com.my/collections/groceries
 Groceries,Angel Sauce Plum Asam 350Gm,350 g,6.45,,,,https://vgg.bites.com.my/collections/groceries/products/angel-sauce-plum-asam-350gm,https://vgg.bites.com.my/collections/groceries
-Groceries,Angel Thick Sauce 500Ml,500 ml,8.75,,,,https://vgg.bites.com.my/collections/groceries/products/angel-thick-sauce-500ml,https://vgg.bites.com.my/collections/groceries
 Groceries,Apple Char Koay Teow Soya Sauce 700G,700 g,14.45,,,,https://vgg.bites.com.my/collections/groceries/products/apple-char-koay-teow-soya-sauce-700g,https://vgg.bites.com.my/collections/groceries
 Groceries,Apple Double Deluxe Light Soya Sauce 700G,700 g,15.20,,,,https://vgg.bites.com.my/collections/groceries/products/apple-double-deluxe-light-soya-sauce-700g,https://vgg.bites.com.my/collections/groceries
 Groceries,Arizona Fruit Punch 22Fl Oz,,7.00,,,,https://vgg.bites.com.my/collections/groceries/products/arizona-fruit-punch-22fl-oz,https://vgg.bites.com.my/collections/groceries
@@ -1728,7 +1724,6 @@ Groceries,Arizona Tea Watermelon 22Fl Oz,,7.00,,,,https://vgg.bites.com.my/colle
 Groceries,Authentic Tea House Ayataka 1.5L,1.5 liter,6.10,,,,https://vgg.bites.com.my/collections/groceries/products/authentic-tea-house-ayataka-15l,https://vgg.bites.com.my/collections/groceries
 Groceries,Ayam Brand Coconut Milk 200Ml,200 ml,4.15,,,,https://vgg.bites.com.my/collections/groceries/products/ayam-brand-coconut-milk-200ml,https://vgg.bites.com.my/collections/groceries
 Groceries,Babas Jintan Manis 70G,70 g,3.30,,,,https://vgg.bites.com.my/collections/groceries/products/babas-jintan-manis-70g,https://vgg.bites.com.my/collections/groceries
-Groceries,Babas Jintan Putih 70G,70 g,4.85,,,,https://vgg.bites.com.my/collections/groceries/products/babas-jintan-putih-70g,https://vgg.bites.com.my/collections/groceries
 Groceries,Babas Kari Ayam/Daging Pedas 250G,250 g,6.70,,,,https://vgg.bites.com.my/collections/groceries/products/babas-kari-ayam-daging-pedas-250g,https://vgg.bites.com.my/collections/groceries
 Groceries,Babas Kari Daging 250G,250 g,6.80,,,,https://vgg.bites.com.my/collections/groceries/products/babas-kari-daging-250g,https://vgg.bites.com.my/collections/groceries
 Groceries,Babas Ketumbar 125G,125 g,3.00,,,,https://vgg.bites.com.my/collections/groceries/products/babas-ketumbar-125g,https://vgg.bites.com.my/collections/groceries
@@ -1758,7 +1753,6 @@ Groceries,Bertolli Extra Virgin Olive Oil 1000Ml,1000 ml,82.65,,,,https://vgg.bi
 Groceries,Bertolli Extra Virgin Olive Oil 250Ml,250 ml,24.40,,,,https://vgg.bites.com.my/collections/groceries/products/bertolli-extra-virgin-olive-oil-250ml,https://vgg.bites.com.my/collections/groceries
 Groceries,Betty Crocker Muffin Mix Banana Nut 6.4Oz 181G,181 g,9.00,,,,https://vgg.bites.com.my/collections/groceries/products/betty-crocker-muffin-mix-banana-nut-64oz181g,https://vgg.bites.com.my/collections/groceries
 Groceries,Betty Crocker Pancake Mix Buttermilk 400G,400 g,10.05,,,,https://vgg.bites.com.my/collections/groceries/products/betty-crocker-pancake-mix-buttermilk-400g,https://vgg.bites.com.my/collections/groceries
-Groceries,Biscoff Spread Crunchy 380G,380 g,28.10,,,,https://vgg.bites.com.my/collections/groceries/products/biscoff-spread-crunchy-380g,https://vgg.bites.com.my/collections/groceries
 Groceries,Blue Key Pau Flour 1Kg,1 kg,5.95,,,,https://vgg.bites.com.my/collections/groceries/products/blue-key-pau-flour-1kg,https://vgg.bites.com.my/collections/groceries
 Groceries,Boh Earl Grey Tea 20x2G,20 x 2 g,10.80,,,,https://vgg.bites.com.my/collections/groceries/products/boh-earl-grey-tea-20sx2g,https://vgg.bites.com.my/collections/groceries
 Groceries,Boh Green Tea Latte 12x27Gm,12 x 27 g,18.20,,,,https://vgg.bites.com.my/collections/groceries/products/boh-green-tea-latte-12sx27gm,https://vgg.bites.com.my/collections/groceries
@@ -1769,12 +1763,7 @@ Groceries,Boh S/S Passion Fruit 20x2Gm,20 x 2 g,11.30,,,,https://vgg.bites.com.m
 Groceries,Boh Teh Tarik Kurang Manis Halia 12X26G,12 x 26 g,18.20,,,,https://vgg.bites.com.my/collections/groceries/products/boh-teh-tarik-kurang-manis-halia-12x26g,https://vgg.bites.com.my/collections/groceries
 Groceries,Boh Teh Tarik Kurang Manis Ori 12x24G,12 x 24 g,18.20,,,,https://vgg.bites.com.my/collections/groceries/products/boh-teh-tarik-kurang-manis-ori-12sx24g,https://vgg.bites.com.my/collections/groceries
 Groceries,Boncafe Mocca Coffee Beans 200G,200 g,28.40,,,,https://vgg.bites.com.my/collections/groceries/products/boncafe-mocca-coffee-beans-200g,https://vgg.bites.com.my/collections/groceries
-Groceries,Bonne Maman Apricot Jam 370G,370 g,24.70,,,,https://vgg.bites.com.my/collections/groceries/products/bonne-maman-apricot-jam-370g,https://vgg.bites.com.my/collections/groceries
-Groceries,Bonne Maman Blueberry Jam 370G,370 g,24.70,,,,https://vgg.bites.com.my/collections/groceries/products/bonne-maman-blueberry-jam-370g,https://vgg.bites.com.my/collections/groceries
 Groceries,Bonne Maman Forest Berries Preserves 370G,370 g,24.70,,,,https://vgg.bites.com.my/collections/groceries/products/bonne-maman-forest-berries-preserves-370g,https://vgg.bites.com.my/collections/groceries
-Groceries,Bonne Maman Orange Marmalade Jam 370G,370 g,24.70,,,,https://vgg.bites.com.my/collections/groceries/products/bonne-maman-orange-marmalade-jam-370g,https://vgg.bites.com.my/collections/groceries
-Groceries,Bonne Maman Raspberry Jam 370G,370 g,24.70,,,,https://vgg.bites.com.my/collections/groceries/products/bonne-maman-raspberry-jam-370g,https://vgg.bites.com.my/collections/groceries
-Groceries,Bonne Maman Strawberry Jam 370G,370 g,24.70,,,,https://vgg.bites.com.my/collections/groceries/products/bonne-maman-strawberry-jam-370g,https://vgg.bites.com.my/collections/groceries
 Groceries,Borges Extra Light Olive Oil 1Ltr,,87.40,,,,https://vgg.bites.com.my/collections/groceries/products/borges-extra-light-olive-oil-1ltr,https://vgg.bites.com.my/collections/groceries
 Groceries,Borges Extra Light Olive Oil 500Ml,500 ml,46.55,,,,https://vgg.bites.com.my/collections/groceries/products/borges-extra-light-olive-oil-500ml,https://vgg.bites.com.my/collections/groceries
 Groceries,Borges Extra Virgin Olive Oil 1L,1 liter,91.00,,,,https://vgg.bites.com.my/collections/groceries/products/borges-extra-virgin-olive-oil-1l,https://vgg.bites.com.my/collections/groceries
@@ -1786,16 +1775,11 @@ Groceries,Brahims Kuah Rendang 180Gm,180 g,7.75,,,,https://vgg.bites.com.my/coll
 Groceries,Brahims Kuah Satay 180Gm,180 g,7.20,,,,https://vgg.bites.com.my/collections/groceries/products/brahims-kuah-satay-180gm,https://vgg.bites.com.my/collections/groceries
 Groceries,Brahims Sambal Tumis Sauce 180Gm,180 g,7.20,,,,https://vgg.bites.com.my/collections/groceries/products/brahims-sambal-tumis-sauce-180gm,https://vgg.bites.com.my/collections/groceries
 Groceries,Cactus Mineral Water 2X5.5L,2x5.5 liter,15.05,,,,https://vgg.bites.com.my/collections/groceries/products/cactus-mineral-water-2x55l,https://vgg.bites.com.my/collections/groceries
-Groceries,Cactus Mineral Water 2X9.5L,2x9.5 liter,21.10,,,,https://vgg.bites.com.my/collections/groceries/products/cactus-mineral-water-2x95l,https://vgg.bites.com.my/collections/groceries
 Groceries,Cactus Mineral Water 5.5L,5.5 liter,7.55,,,,https://vgg.bites.com.my/collections/groceries/products/cactus-mineral-water-55l,https://vgg.bites.com.my/collections/groceries
 Groceries,Cactus Mineral Water 6In1 6X1.5L,6x1.5 liter,7.70,,,,https://vgg.bites.com.my/collections/groceries/products/cactus-mineral-water-6in1-6x15l,https://vgg.bites.com.my/collections/groceries
 Groceries,Cactus Mineral Water 9.5L,9.5 liter,10.55,,,,https://vgg.bites.com.my/collections/groceries/products/cactus-mineral-water-95l,https://vgg.bites.com.my/collections/groceries
 Groceries,Cadbury Baking Milk Chocolate Chips 200G,200 g,23.90,,,,https://vgg.bites.com.my/collections/groceries/products/cadbury-baking-milk-chocolate-chips-200g,https://vgg.bites.com.my/collections/groceries
-Groceries,Cadbury Drinking Chocolate 250G,250 g,23.90,,,,https://vgg.bites.com.my/collections/groceries/products/cadbury-drinking-chocolate-250g-1,https://vgg.bites.com.my/collections/groceries
 Groceries,Cap Tian Nu Kicap Cair 750Ml,750 ml,15.00,,,,https://vgg.bites.com.my/collections/groceries/products/cap-tian-nu-kicap-cair-750ml,https://vgg.bites.com.my/collections/groceries
-Groceries,Captain Granola Cocoa Hazelnut 200G,200 g,16.90,,,,https://vgg.bites.com.my/collections/groceries/products/captain-granola-cocoa-hazelnut-200g,https://vgg.bites.com.my/collections/groceries
-Groceries,Captain Granola Gula Melaka& Coconut 220G,220 g,16.90,,,,https://vgg.bites.com.my/collections/groceries/products/captain-granola-gula-melaka-coconut-220g,https://vgg.bites.com.my/collections/groceries
-Groceries,Captain Granola Strawberry Yoghurt 220G,220 g,16.90,,,,https://vgg.bites.com.my/collections/groceries/products/captain-granola-strawberry-yoghurt-220g,https://vgg.bites.com.my/collections/groceries
 Groceries,Captain Instant Rolled Oats 800G,800 g,10.95,,,,https://vgg.bites.com.my/collections/groceries/products/captain-instant-rolled-oats-800g,https://vgg.bites.com.my/collections/groceries
 Groceries,Captain Oat Instant Oat 800G,800 g,10.95,,,,https://vgg.bites.com.my/collections/groceries/products/captain-oat-instant-oat-800g,https://vgg.bites.com.my/collections/groceries
 Groceries,Captain Oat Quick Cook 800G,800 g,10.95,,,,https://vgg.bites.com.my/collections/groceries/products/captain-oat-quick-cook-800g,https://vgg.bites.com.my/collections/groceries
@@ -1853,7 +1837,6 @@ Groceries,F&N Fruitade 325Ml,325 ml,1.80,,,,https://vgg.bites.com.my/collections
 Groceries,F&N Ginger Ade 1.5L,1.5 liter,4.45,,,,https://vgg.bites.com.my/collections/groceries/products/f-n-ginger-ade-1-5l,https://vgg.bites.com.my/collections/groceries
 Groceries,F&N Grape Cordial 2L,2 liter,12.75,,,,https://vgg.bites.com.my/collections/groceries/products/f-n-grape-cordial-2l,https://vgg.bites.com.my/collections/groceries
 Groceries,F&N Ice Cream Soda 1.5L,1.5 liter,4.45,,,,https://vgg.bites.com.my/collections/groceries/products/f-n-ice-cream-soda-1-5l,https://vgg.bites.com.my/collections/groceries
-Groceries,F&N Ice Cream Soda 325Ml,325 ml,1.80,,,,https://vgg.bites.com.my/collections/groceries/products/fn-ice-cream-soda-325ml,https://vgg.bites.com.my/collections/groceries
 Groceries,F&N Orange 1.5Ltr,,4.45,,,,https://vgg.bites.com.my/collections/groceries/products/f-n-orange-1-5ltr,https://vgg.bites.com.my/collections/groceries
 Groceries,F&N Orange 500Ml,500 ml,2.30,,,,https://vgg.bites.com.my/collections/groceries/products/fn-orange-500ml,https://vgg.bites.com.my/collections/groceries
 Groceries,F&N Rose Syrup Cordial 2L,2 liter,12.75,,,,https://vgg.bites.com.my/collections/groceries/products/f-n-rose-syrup-cordial-2l,https://vgg.bites.com.my/collections/groceries
@@ -1882,7 +1865,6 @@ Groceries,Haco Suiss Special Blend Medium Roast 100G,100 g,47.65,,,,https://vgg.
 Groceries,Hai Yong Pucuk Goreng Mini 200Gm,200 g,14.10,,,,https://vgg.bites.com.my/collections/groceries/products/hai-yong-pucuk-goreng-mini-200gm,https://vgg.bites.com.my/collections/groceries
 Groceries,Haidilao Mushroom Flavor Hot Pot Seasoning 110G,110 g,13.50,,,,https://vgg.bites.com.my/collections/groceries/products/haidilao-mushroom-flavor-hot-pot-seasoning-110g,https://vgg.bites.com.my/collections/groceries
 Groceries,Hamadaya Japanese Reduced Salt Soy Sauce 500Ml,500 ml,16.95,,,,https://vgg.bites.com.my/collections/groceries/products/hamadaya-japanese-reduced-salt-soy-sauce-500ml,https://vgg.bites.com.my/collections/groceries
-Groceries,Hansung Passion Fruit Hanrabong Tea 1150G,1150 g,45.45,,,,https://vgg.bites.com.my/collections/groceries/products/hansung-passion-fruit-hanrabong-tea-1150g,https://vgg.bites.com.my/collections/groceries
 Groceries,Heinz Baked Beans Tomato 3X300G,3 x 300 g,26.25,,,,https://vgg.bites.com.my/collections/groceries/products/heinz-baked-beans-tomato-3x300g,https://vgg.bites.com.my/collections/groceries
 Groceries,Heinz Bbq Sauce Honey & Garlic 600G,600 g,19.10,,,,https://vgg.bites.com.my/collections/groceries/products/heinz-bbq-sauce-honey-garlic-600g,https://vgg.bites.com.my/collections/groceries
 Groceries,Heinz Chicken Broth 1L,1 liter,21.55,,,,https://vgg.bites.com.my/collections/groceries/products/heinz-chicken-broth-1l,https://vgg.bites.com.my/collections/groceries
@@ -1898,31 +1880,17 @@ Groceries,Hellman's Real Mayonnaise Jar 400G,400 g,20.50,,,,https://vgg.bites.co
 Groceries,Hellmann Ex Light Mayonnaise Squeezy 430Ml,430 ml,18.90,,,,https://vgg.bites.com.my/collections/groceries/products/hellmann-ex-light-mayonnaise-squeezy-430ml,https://vgg.bites.com.my/collections/groceries
 Groceries,Hellmann Light Mayonnaise Squeezy 430Ml,430 ml,19.90,,,,https://vgg.bites.com.my/collections/groceries/products/hellmann-light-mayonnaise-squeezy-430ml,https://vgg.bites.com.my/collections/groceries
 Groceries,Hellmann Real Mayonnaise Squeezy 430Ml,430 ml,19.90,,,,https://vgg.bites.com.my/collections/groceries/products/hellmann-real-mayonnaise-squeezy-430ml,https://vgg.bites.com.my/collections/groceries
-Groceries,Hexa Basil Leaves 20G,20 g,4.30,,,,https://vgg.bites.com.my/collections/groceries/products/hexa-basil-leaves-20g,https://vgg.bites.com.my/collections/groceries
-Groceries,Hexa Bay Leaves 10G,10 g,3.70,,,,https://vgg.bites.com.my/collections/groceries/products/hexa-bay-leaves-10g,https://vgg.bites.com.my/collections/groceries
-Groceries,Hexa Black Peppercorn 40G,40 g,6.25,,,,https://vgg.bites.com.my/collections/groceries/products/hexa-black-peppercorn-40g,https://vgg.bites.com.my/collections/groceries
-Groceries,Hexa Cayenne Pepper Powder 40G,40 g,5.85,,,,https://vgg.bites.com.my/collections/groceries/products/hexa-cayenne-pepper-powder-40g,https://vgg.bites.com.my/collections/groceries
-Groceries,Hexa Chilly Powder 40G,40 g,3.75,,,,https://vgg.bites.com.my/collections/groceries/products/hexa-chilly-powder-40g,https://vgg.bites.com.my/collections/groceries
-Groceries,Hexa Coarse Black Pepper 30G,30 g,7.55,,,,https://vgg.bites.com.my/collections/groceries/products/hexa-coarse-black-pepper-30g,https://vgg.bites.com.my/collections/groceries
-Groceries,Hexa Corriander Powder 50G,50 g,3.10,,,,https://vgg.bites.com.my/collections/groceries/products/hexa-corriander-powder-50g,https://vgg.bites.com.my/collections/groceries
 Groceries,Hexa Cummin Powder 50G,50 g,4.05,,,,https://vgg.bites.com.my/collections/groceries/products/hexa-cummin-powder-50g,https://vgg.bites.com.my/collections/groceries
-Groceries,Hexa Garam Masala 50G,50 g,5.90,,,,https://vgg.bites.com.my/collections/groceries/products/hexa-garam-masala-50g,https://vgg.bites.com.my/collections/groceries
-Groceries,Hexa Garlic Powder 40G,40 g,7.60,,,,https://vgg.bites.com.my/collections/groceries/products/hexa-garlic-powder-40g,https://vgg.bites.com.my/collections/groceries
-Groceries,Hexa Oregano Leaves 20G,20 g,4.30,,,,https://vgg.bites.com.my/collections/groceries/products/hexa-oregano-leaves-20g,https://vgg.bites.com.my/collections/groceries
 Groceries,Hexa Paprika Powder 30G,30 g,4.55,,,,https://vgg.bites.com.my/collections/groceries/products/hexa-paprika-powder-30g,https://vgg.bites.com.my/collections/groceries
 Groceries,Hexa Parsley Leaves 15G,15 g,4.90,,,,https://vgg.bites.com.my/collections/groceries/products/hexa-parsley-leaves-15g,https://vgg.bites.com.my/collections/groceries
 Groceries,Homesoy Brown Sugar 6X250Ml,6 x 250 ml,8.20,,,,https://vgg.bites.com.my/collections/groceries/products/homesoy-brown-sugar-6x250ml,https://vgg.bites.com.my/collections/groceries
-Groceries,Horlicks Original Refill 360G,360 g,14.70,,,,https://vgg.bites.com.my/collections/groceries/products/horlicks-original-refill-360g,https://vgg.bites.com.my/collections/groceries
 Groceries,Hosen Lychee 565G,565 g,10.20,,,,https://vgg.bites.com.my/collections/groceries/products/hosen-lychee-565g,https://vgg.bites.com.my/collections/groceries
 Groceries,Hosen Straw Mushroom 425G,425 g,5.05,,,,https://vgg.bites.com.my/collections/groceries/products/hosen-straw-mushroom-425g,https://vgg.bites.com.my/collections/groceries
-Groceries,Hup Seng Special Cream Cracker 225G,225 g,5.70,,,,https://vgg.bites.com.my/collections/groceries/products/hup-seng-special-cream-cracker-225g,https://vgg.bites.com.my/collections/groceries
 Groceries,Ice Mountain Mineral Water 1.5L,1.5 liter,1.70,,,,https://vgg.bites.com.my/collections/groceries/products/ice-mountain-mineral-water-15l,https://vgg.bites.com.my/collections/groceries
 Groceries,Ideal Evaporated 390G,390 g,5.50,,,,https://vgg.bites.com.my/collections/groceries/products/ideal-evaporated-390g,https://vgg.bites.com.my/collections/groceries
-Groceries,Ikan Bilis Kopek Belah Putih Tempatan +/-100G,,10.75,,,,https://vgg.bites.com.my/collections/groceries/products/ikan-bilis-kopek-belah-putih-tempatan-100g,https://vgg.bites.com.my/collections/groceries
 Groceries,Ikan Masin Tenggirijeruk Small Btl,,20.90,,,,https://vgg.bites.com.my/collections/groceries/products/ikan-masin-tenggirijeruk-small-btl,https://vgg.bites.com.my/collections/groceries
 Groceries,Illy Bold Roast Bean 250G,250 g,66.05,,,,https://vgg.bites.com.my/collections/groceries/products/illy-bold-roast-bean-250g,https://vgg.bites.com.my/collections/groceries
 Groceries,Illy Bold Roast Ground 250G,250 g,66.05,,,,https://vgg.bites.com.my/collections/groceries/products/illy-bold-roast-ground-250g,https://vgg.bites.com.my/collections/groceries
-Groceries,Illy Classic Roast Bean 250G,250 g,66.05,,,,https://vgg.bites.com.my/collections/groceries/products/illy-classic-roast-bean-250g,https://vgg.bites.com.my/collections/groceries
 Groceries,International Roast Coffee 500G,500 g,75.85,,,,https://vgg.bites.com.my/collections/groceries/products/international-roast-coffee-500g,https://vgg.bites.com.my/collections/groceries
 Groceries,Jif Peanut Butter Creamy 16Oz,,19.80,,,,https://vgg.bites.com.my/collections/groceries/products/jif-peanut-butter-creamy-16oz,https://vgg.bites.com.my/collections/groceries
 Groceries,Jif Peanut Butter Crunchy 16Oz,,19.80,,,,https://vgg.bites.com.my/collections/groceries/products/jif-peanut-butter-crunchy-16oz,https://vgg.bites.com.my/collections/groceries
@@ -1933,13 +1901,9 @@ Groceries,John West Salmon Temp Lemon & C.Pepper 95G,95 g,10.50,,,,https://vgg.b
 Groceries,John West Smoked Salmon Slices 125G,125 g,16.90,,,,https://vgg.bites.com.my/collections/groceries/products/john-west-smoked-salmon-slices-125g,https://vgg.bites.com.my/collections/groceries
 Groceries,John West Tuna Chunk In Spring Water 425G,425 g,26.25,,,,https://vgg.bites.com.my/collections/groceries/products/john-west-tuna-chunk-in-spring-water-425g,https://vgg.bites.com.my/collections/groceries
 Groceries,Kara Coconut Cream 500Ml,500 ml,9.60,,,,https://vgg.bites.com.my/collections/groceries/products/kara-coconut-cream-500ml,https://vgg.bites.com.my/collections/groceries
-Groceries,Kellogg's Coco Chex 330G,330 g,14.90,,,,https://vgg.bites.com.my/collections/groceries/products/kellogg-s-coco-chex-330g,https://vgg.bites.com.my/collections/groceries
 Groceries,Kellogg's Coco Pops 190G,190 g,9.90,,,,https://vgg.bites.com.my/collections/groceries/products/kelloggs-coco-pops-190g,https://vgg.bites.com.my/collections/groceries
 Groceries,Kellogg's Coco Pops 350G,350 g,14.90,,,,https://vgg.bites.com.my/collections/groceries/products/kellogg-s-coco-pops-350g,https://vgg.bites.com.my/collections/groceries
-Groceries,Kellogg's Corn Flakes 150G,150 g,6.20,,,,https://vgg.bites.com.my/collections/groceries/products/kelloggs-corn-flakes-150g,https://vgg.bites.com.my/collections/groceries
 Groceries,Kellogg's Corn Flakes 500G,500 g,16.05,,,,https://vgg.bites.com.my/collections/groceries/products/kellogg-s-corn-flakes-500g,https://vgg.bites.com.my/collections/groceries
-Groceries,Kellogg's Dark Chocolate Granola 220G,220 g,23.80,,,,https://vgg.bites.com.my/collections/groceries/products/kellogg-s-dark-chocolate-granola-220g,https://vgg.bites.com.my/collections/groceries
-Groceries,Kellogg's Dinosaur Froot Loops 285G,285 g,15.10,,,,https://vgg.bites.com.my/collections/groceries/products/kellogg-s-dinosaur-froot-loops-285g,https://vgg.bites.com.my/collections/groceries
 Groceries,Kellogg's Froot Loops 150G,150 g,9.90,,,,https://vgg.bites.com.my/collections/groceries/products/kelloggs-froot-loops-150g,https://vgg.bites.com.my/collections/groceries
 Groceries,Kellogg's Froot Loops 285G,285 g,14.90,,,,https://vgg.bites.com.my/collections/groceries/products/kellogg-s-froot-loops-285g,https://vgg.bites.com.my/collections/groceries
 Groceries,Kellogg's Frosties 175G,175 g,9.90,,,,https://vgg.bites.com.my/collections/groceries/products/kelloggs-frosties-175g,https://vgg.bites.com.my/collections/groceries
@@ -1949,14 +1913,9 @@ Groceries,Kellogg's Krave Milk Chocolate 410G,410 g,30.30,,,,https://vgg.bites.c
 Groceries,Kellogg's Mueslix  Raisin & Almond 355G,355 g,19.30,,,,https://vgg.bites.com.my/collections/groceries/products/kelloggs-mueslix-raisin-almond-355g,https://vgg.bites.com.my/collections/groceries
 Groceries,Kellogg's Mueslix Harvest Fruit 355G,355 g,19.30,,,,https://vgg.bites.com.my/collections/groceries/products/kelloggs-mueslix-harvest-fruit-355g,https://vgg.bites.com.my/collections/groceries
 Groceries,Kellogg's Nutri Grain 290G,290 g,30.30,,,,https://vgg.bites.com.my/collections/groceries/products/kellogg-s-nutri-grain-290g,https://vgg.bites.com.my/collections/groceries
-Groceries,Kellogg's Super Berry Granola 220G,220 g,23.80,,,,https://vgg.bites.com.my/collections/groceries/products/kellogg-s-super-berry-granola-220g,https://vgg.bites.com.my/collections/groceries
-Groceries,Kellogg's Unicorn Froot Loops 285G,285 g,14.90,,,,https://vgg.bites.com.my/collections/groceries/products/kellogg-s-unicorn-froot-loops-285g,https://vgg.bites.com.my/collections/groceries
 Groceries,Kewpie Dressing Thousand Island 210Ml,210 ml,9.29,,,,https://vgg.bites.com.my/collections/groceries/products/kewpie-dressing-thousand-island-210ml,https://vgg.bites.com.my/collections/groceries
 Groceries,Kewpie Hot Spicy Dressing 210Ml,210 ml,9.40,,,,https://vgg.bites.com.my/collections/groceries/products/kewpie-hot-spicy-dressing-210ml,https://vgg.bites.com.my/collections/groceries
-Groceries,Kewpie Mayonnaise Mild Type 130Ml,130 ml,6.20,,,,https://vgg.bites.com.my/collections/groceries/products/kewpie-mayonnaise-mild-type-130ml,https://vgg.bites.com.my/collections/groceries
-Groceries,Kewpie Mayonnaise Mild Type 310Ml,310 ml,12.25,,,,https://vgg.bites.com.my/collections/groceries/products/kewpie-mayonnaise-mild-type-310ml,https://vgg.bites.com.my/collections/groceries
 Groceries,Kewpie Mayonnaise Sandwich Spread 310Ml,310 ml,11.15,,,,https://vgg.bites.com.my/collections/groceries/products/kewpie-mayonnaise-sandwich-spread-310ml,https://vgg.bites.com.my/collections/groceries
-Groceries,Kewpie Sandwich Spread Cheesy Cheese 310Ml,310 ml,11.85,,,,https://vgg.bites.com.my/collections/groceries/products/kewpie-sandwich-spread-cheesy-cheese-310ml,https://vgg.bites.com.my/collections/groceries
 Groceries,Kewpie Sandwich Spread Spicy Blck Pepper 310Ml,310 ml,11.85,,,,https://vgg.bites.com.my/collections/groceries/products/kewpie-sandwich-spread-spicy-blck-pepper-310ml,https://vgg.bites.com.my/collections/groceries
 Groceries,Kewpie Sesame Dressing Soy Sauce 210Ml,210 ml,8.10,,,,https://vgg.bites.com.my/collections/groceries/products/kewpie-sesame-dressing-soy-sauce-210ml,https://vgg.bites.com.my/collections/groceries
 Groceries,Kewpie Yuzu Roasted Sesame 210Ml,210 ml,9.29,,,,https://vgg.bites.com.my/collections/groceries/products/kewpie-yuzu-roasted-sesame-210ml,https://vgg.bites.com.my/collections/groceries
@@ -1975,15 +1934,12 @@ Groceries,Kimball Spaghetti Traditional 330G,330 g,6.85,,,,https://vgg.bites.com
 Groceries,Kimball Thai Chilli Sauce 355G,355 g,5.05,,,,https://vgg.bites.com.my/collections/groceries/products/kimball-thai-chilli-sauce-355g,https://vgg.bites.com.my/collections/groceries
 Groceries,Kimball Tomato Ketchup 325G,325 g,3.75,,,,https://vgg.bites.com.my/collections/groceries/products/kimball-tomato-ketchup-325g,https://vgg.bites.com.my/collections/groceries
 Groceries,Kimball Tomato Ketchup 485G,485 g,5.35,,,,https://vgg.bites.com.my/collections/groceries/products/kimball-tomato-ketchup-485g,https://vgg.bites.com.my/collections/groceries
-Groceries,King Rice Bran Oil 1L,1 liter,22.95,,,,https://vgg.bites.com.my/collections/groceries/products/king-rice-bran-oil-1l,https://vgg.bites.com.my/collections/groceries
 Groceries,King Rice Bran Oil 500Ml,500 ml,13.75,,,,https://vgg.bites.com.my/collections/groceries/products/king-rice-bran-oil-500ml,https://vgg.bites.com.my/collections/groceries
-Groceries,Kipas Udang Kicap Lemak Manis 345Gm,345 g,7.30,,,,https://vgg.bites.com.my/collections/groceries/products/kipas-udang-kicap-lemak-manis-345gm,https://vgg.bites.com.my/collections/groceries
 Groceries,Kirks Creaming Soda Originals 375Ml,375 ml,8.90,,,,https://vgg.bites.com.my/collections/groceries/products/kirks-creaming-soda-originals-375ml,https://vgg.bites.com.my/collections/groceries
 Groceries,Kirks Original Lemonade 375Ml,375 ml,8.90,,,,https://vgg.bites.com.my/collections/groceries/products/kirks-original-lemonade-375ml,https://vgg.bites.com.my/collections/groceries
 Groceries,Knife Classic Light Soy Sauce 500Ml,500 ml,6.49,7.25,0.76,10.50,https://vgg.bites.com.my/collections/groceries/products/knife-classic-light-soy-sauce-500ml,https://vgg.bites.com.my/collections/groceries
 Groceries,Knife Cooking Oil 1Kg,1 kg,8.50,,,,https://vgg.bites.com.my/collections/groceries/products/knife-cooking-oil-1kg,https://vgg.bites.com.my/collections/groceries
 Groceries,Knife Cooking Oil 2Kg,2 kg,16.30,,,,https://vgg.bites.com.my/collections/groceries/products/knife-cooking-oil-2kg,https://vgg.bites.com.my/collections/groceries
-Groceries,Knife Cooking Oil 3Kg,3 kg,24.10,,,,https://vgg.bites.com.my/collections/groceries/products/knife-cooking-oil-3kg,https://vgg.bites.com.my/collections/groceries
 Groceries,Knife Cooking Oil 5Kg,5 kg,36.95,,,,https://vgg.bites.com.my/collections/groceries/products/knife-cooking-oil-5kg,https://vgg.bites.com.my/collections/groceries
 Groceries,Knife Light Soy Sauce 500Ml,500 ml,6.25,,,,https://vgg.bites.com.my/collections/groceries/products/knife-light-soy-sauce-500ml,https://vgg.bites.com.my/collections/groceries
 Groceries,Knife Pure Sesame Oil 140Ml,140 ml,8.15,,,,https://vgg.bites.com.my/collections/groceries/products/knife-pure-sesame-oil-140ml,https://vgg.bites.com.my/collections/groceries
@@ -1999,18 +1955,12 @@ Groceries,Knorr Cube Tom Yam 6Pcs 60G,60 g,3.70,,,,https://vgg.bites.com.my/coll
 Groceries,Knorr Ikan Bilis Powder 120Gm,120 g,6.10,,,,https://vgg.bites.com.my/collections/groceries/products/knorr-ikan-bilis-powder-120gm,https://vgg.bites.com.my/collections/groceries
 Groceries,Knorr Stock Pot Beef 4X28G,4 x 28 g,13.90,,,,https://vgg.bites.com.my/collections/groceries/products/knorr-stock-pot-beef-4x28g,https://vgg.bites.com.my/collections/groceries
 Groceries,Knorr Stock Pot Chicken 4X28G,4 x 28 g,13.90,,,,https://vgg.bites.com.my/collections/groceries/products/knorr-stock-pot-chicken-4x28g,https://vgg.bites.com.my/collections/groceries
-Groceries,Korean Marinade Hot & Spicy 500G,500 g,27.10,,,,https://vgg.bites.com.my/collections/groceries/products/korean-marinade-hot-spicy-500g,https://vgg.bites.com.my/collections/groceries
 Groceries,La Costena Chipotle Sauce 145G,145 g,6.90,,,,https://vgg.bites.com.my/collections/groceries/products/la-costena-chipotle-sauce-145g,https://vgg.bites.com.my/collections/groceries
 Groceries,La Costena Dip Sauce-Hot 453G,453 g,18.90,,,,https://vgg.bites.com.my/collections/groceries/products/la-costena-dip-sauce-hot-453g,https://vgg.bites.com.my/collections/groceries
 Groceries,La Costena Whole Black Beans 540Gm,540 g,11.00,,,,https://vgg.bites.com.my/collections/groceries/products/la-costena-whole-black-beans-540gm,https://vgg.bites.com.my/collections/groceries
 Groceries,La Costena Whole Jalapeno Peppers Glass 440G,440 g,15.10,,,,https://vgg.bites.com.my/collections/groceries/products/la-costena-whole-jalapeno-peppers-glass-440g,https://vgg.bites.com.my/collections/groceries
-Groceries,Labour Cooking Oil 1Kg,1 kg,6.90,,,,https://vgg.bites.com.my/collections/groceries/products/labour-cooking-oil-1kg,https://vgg.bites.com.my/collections/groceries
-Groceries,Labour Cooking Oil 2Kg,2 kg,13.20,,,,https://vgg.bites.com.my/collections/groceries/products/labour-cooking-oil-2kg,https://vgg.bites.com.my/collections/groceries
-Groceries,Labour Cooking Oil 3Kg,3 kg,19.60,,,,https://vgg.bites.com.my/collections/groceries/products/labour-cooking-oil-3kg,https://vgg.bites.com.my/collections/groceries
-Groceries,Labour Cooking Oil 5Kg,5 kg,30.90,,,,https://vgg.bites.com.my/collections/groceries/products/labour-cooking-oil-5kg,https://vgg.bites.com.my/collections/groceries
 Groceries,Ladys Choice Peanut Butter Choco Stripe 500G,500 g,21.25,,,,https://vgg.bites.com.my/collections/groceries/products/ladys-choice-peanut-butter-choco-stripe-500g,https://vgg.bites.com.my/collections/groceries
 Groceries,Ladys Choice Peanut Butter Chunky 500G,500 g,20.20,,,,https://vgg.bites.com.my/collections/groceries/products/ladys-choice-peanut-butter-chunky-500g,https://vgg.bites.com.my/collections/groceries
-Groceries,Lavazza Qualita Oro Tin 250G,250 g,48.30,,,,https://vgg.bites.com.my/collections/groceries/products/lavazza-qualita-oro-tin-250g,https://vgg.bites.com.my/collections/groceries
 Groceries,Le Almond Flour 200G,200 g,18.90,,,,https://vgg.bites.com.my/collections/groceries/products/le-almond-flour-200g,https://vgg.bites.com.my/collections/groceries
 Groceries,Lea & Perrins Worcestershire Sauce 150Ml,150 ml,11.85,,,,https://vgg.bites.com.my/collections/groceries/products/lea-perrins-worcestershire-sauce-150ml,https://vgg.bites.com.my/collections/groceries
 Groceries,Leggo's Carbonara 490G,490 g,13.80,,,,https://vgg.bites.com.my/collections/groceries/products/leggo-s-carbonara-490g,https://vgg.bites.com.my/collections/groceries
@@ -2032,7 +1982,6 @@ Groceries,Lkk Hoisin Sauce 240G,240 g,8.55,,,,https://vgg.bites.com.my/collectio
 Groceries,Lkk Kum Chun Oyster Sauce 770G,770 g,8.80,,,,https://vgg.bites.com.my/collections/groceries/products/lkk-kum-chun-oyster-sauce-770g,https://vgg.bites.com.my/collections/groceries
 Groceries,Lkk Kum Light Soy 500Ml,500 ml,9.20,,,,https://vgg.bites.com.my/collections/groceries/products/lkk-kum-light-soy-500ml,https://vgg.bites.com.my/collections/groceries
 Groceries,Lkk Kum Thick Dark Sauce 500Ml,500 ml,9.20,,,,https://vgg.bites.com.my/collections/groceries/products/lkk-kum-thick-dark-sauce-500ml,https://vgg.bites.com.my/collections/groceries
-Groceries,Lkk Kung Po Paste 90G,90 g,5.25,,,,https://vgg.bites.com.my/collections/groceries/products/lkk-kung-po-paste-90g,https://vgg.bites.com.my/collections/groceries
 Groceries,Lkk Oriental Bbq Sauce 240G,240 g,8.85,,,,https://vgg.bites.com.my/collections/groceries/products/lkk-oriental-bbq-sauce-240g,https://vgg.bites.com.my/collections/groceries
 Groceries,Lkk Panda Oyster Sauce 510G,510 g,9.25,,,,https://vgg.bites.com.my/collections/groceries/products/lkk-panda-oyster-sauce-510g,https://vgg.bites.com.my/collections/groceries
 Groceries,Lkk Panda Oyster Sauce 770G,770 g,10.85,,,,https://vgg.bites.com.my/collections/groceries/products/lkk-panda-oyster-sauce-770g,https://vgg.bites.com.my/collections/groceries
@@ -2090,17 +2039,8 @@ Groceries,Mayver's Dark Roast Peanut Butter Crunchy 375G,375 g,27.50,,,,https://
 Groceries,Mccormick Black Peppercorn Grinder 28G,28 g,13.30,,,,https://vgg.bites.com.my/collections/groceries/products/mccormick-black-peppercorn-grinder-28g,https://vgg.bites.com.my/collections/groceries
 Groceries,Mccormick Grill Mates Bbq V/Smkhse 500G,500 g,14.95,,,,https://vgg.bites.com.my/collections/groceries/products/mccormick-grill-mates-bbq-v-smkhse-500g,https://vgg.bites.com.my/collections/groceries
 Groceries,Medella Coconut Cooking Oil 1L,1 liter,28.90,,,,https://vgg.bites.com.my/collections/groceries/products/medella-coconut-cooking-oil-1l,https://vgg.bites.com.my/collections/groceries
-Groceries,Meriah Bay Leaves 10Gm,10 g,2.50,,,,https://vgg.bites.com.my/collections/groceries/products/meriah-bay-leaves-10gm,https://vgg.bites.com.my/collections/groceries
-Groceries,Meriah Biji Ketumbar 50Gm,50 g,1.50,,,,https://vgg.bites.com.my/collections/groceries/products/meriah-biji-ketumbar-50gm,https://vgg.bites.com.my/collections/groceries
-Groceries,Meriah Black Pepper Coarse 50G,50 g,6.60,,,,https://vgg.bites.com.my/collections/groceries/products/meriah-black-pepper-coarse-50g,https://vgg.bites.com.my/collections/groceries
-Groceries,Meriah Black Pepper Ground 50G,50 g,6.60,,,,https://vgg.bites.com.my/collections/groceries/products/meriah-black-pepper-ground-50g,https://vgg.bites.com.my/collections/groceries
-Groceries,Meriah Bread Crumbs Italian Herbs 250G,250 g,8.90,,,,https://vgg.bites.com.my/collections/groceries/products/meriah-bread-crumbs-italian-herbs-250g,https://vgg.bites.com.my/collections/groceries
 Groceries,Meriah Buah Pelaga 18Gm,18 g,7.50,,,,https://vgg.bites.com.my/collections/groceries/products/meriah-buah-pelaga-18gm,https://vgg.bites.com.my/collections/groceries
-Groceries,Meriah Italian Herbs 20G,20 g,4.10,,,,https://vgg.bites.com.my/collections/groceries/products/meriah-italian-herbs-20g,https://vgg.bites.com.my/collections/groceries
-Groceries,Meriah Jintan Putih 50G,50 g,3.35,,,,https://vgg.bites.com.my/collections/groceries/products/meriah-jintan-putih-50g,https://vgg.bites.com.my/collections/groceries
 Groceries,Meriah Kayu Manis 50Gm,50 g,3.95,,,,https://vgg.bites.com.my/collections/groceries/products/meriah-kayu-manis-50gm,https://vgg.bites.com.my/collections/groceries
-Groceries,Meriah Lada Putih 40Gm,40 g,7.05,,,,https://vgg.bites.com.my/collections/groceries/products/meriah-lada-putih-40gm,https://vgg.bites.com.my/collections/groceries
-Groceries,Meriah Onion Powder 50G,50 g,3.80,,,,https://vgg.bites.com.my/collections/groceries/products/meriah-onion-powder-50g,https://vgg.bites.com.my/collections/groceries
 Groceries,Meriah S L/Hitam Kasar40,,6.15,,,,https://vgg.bites.com.my/collections/groceries/products/meriah-s-lhitam-kasar40,https://vgg.bites.com.my/collections/groceries
 Groceries,Mewah Bay Leaves 20G,20 g,4.90,,,,https://vgg.bites.com.my/collections/groceries/products/mewah-bay-leaves-20g,https://vgg.bites.com.my/collections/groceries
 Groceries,Mewah Chili Flakes 50G,50 g,6.90,,,,https://vgg.bites.com.my/collections/groceries/products/mewah-chili-flakes-50g,https://vgg.bites.com.my/collections/groceries
@@ -2126,15 +2066,11 @@ Groceries,Milo Activ-Go Less Sugar 10X27G,10 x 27 g,14.15,,,,https://vgg.bites.c
 Groceries,Milo Activ-Go Whole Cereal 10X36G,10 x 36 g,14.95,,,,https://vgg.bites.com.my/collections/groceries/products/milo-activ-go-whole-cereal-10x36g,https://vgg.bites.com.my/collections/groceries
 Groceries,Milo Cereal 450G,450 g,17.50,,,,https://vgg.bites.com.my/collections/groceries/products/milo-cereal-450g,https://vgg.bites.com.my/collections/groceries
 Groceries,Minute Maid Orange 300Ml,300 ml,2.40,,,,https://vgg.bites.com.my/collections/groceries/products/minute-maid-orange-300ml,https://vgg.bites.com.my/collections/groceries
-Groceries,Minute Maid Plus Orange 1.5L,1.5 liter,5.60,,,,https://vgg.bites.com.my/collections/groceries/products/minute-maid-plus-orange-15l,https://vgg.bites.com.my/collections/groceries
 Groceries,Minute Maid Refresh Orange 300Ml,300 ml,1.75,,,,https://vgg.bites.com.my/collections/groceries/products/minute-maid-refresh-orange-300ml,https://vgg.bites.com.my/collections/groceries
-Groceries,Mission Mini Wraps Original 300G,300 g,9.00,,,,https://vgg.bites.com.my/collections/groceries/products/mission-mini-wraps-original-300g,https://vgg.bites.com.my/collections/groceries
 Groceries,Mission Plain Pizza Crust 300G,300 g,9.00,,,,https://vgg.bites.com.my/collections/groceries/products/mission-plain-pizza-crust-300g,https://vgg.bites.com.my/collections/groceries
 Groceries,Mission Quinoa Wraps 360G,360 g,9.50,,,,https://vgg.bites.com.my/collections/groceries/products/mission-quinoa-wraps-360g,https://vgg.bites.com.my/collections/groceries
 Groceries,Mission Wholemeal Pizza Crust 300G,300 g,9.00,,,,https://vgg.bites.com.my/collections/groceries/products/mission-wholemeal-pizza-crust-300g,https://vgg.bites.com.my/collections/groceries
-Groceries,Mission Wraps 6 Grains 8's 360G,360 g,9.00,,,,https://vgg.bites.com.my/collections/groceries/products/mission-wraps-6-grains-8-s-360g,https://vgg.bites.com.my/collections/groceries
 Groceries,Mission Wraps Wholegrain 8's 360Gm,360 g,9.00,,,,https://vgg.bites.com.my/collections/groceries/products/mission-wraps-wholegrain-8-s-360gm,https://vgg.bites.com.my/collections/groceries
-Groceries,Mitsukan Honteri Mirin Su 500Ml,500 ml,15.90,,,,https://vgg.bites.com.my/collections/groceries/products/mitsukan-honteri-mirin-su-500ml,https://vgg.bites.com.my/collections/groceries
 Groceries,Moccona Indulgence Instant Coffee 100G,100 g,31.30,,,,https://vgg.bites.com.my/collections/groceries/products/moccona-indulgence-instant-coffee-100g,https://vgg.bites.com.my/collections/groceries
 Groceries,Moccona Roasted Hazelnut Fd Coffee 95G,95 g,31.30,,,,https://vgg.bites.com.my/collections/groceries/products/moccona-roasted-hazelnut-fd-coffee-95g,https://vgg.bites.com.my/collections/groceries
 Groceries,Monster Energy Lewis Hamilton 500Ml,500 ml,12.05,,,,https://vgg.bites.com.my/collections/groceries/products/monster-energy-lewis-hamilton-500ml,https://vgg.bites.com.my/collections/groceries
@@ -2143,11 +2079,8 @@ Groceries,Mornflakes Hawaiian Oat Granola 500G,500 g,18.55,,,,https://vgg.bites.
 Groceries,Mother's Choice Spread 500G,500 g,11.55,,,,https://vgg.bites.com.my/collections/groceries/products/mothers-choice-spread-500g,https://vgg.bites.com.my/collections/groceries
 Groceries,Mp Thai Chili Paste 114G,114 g,9.10,,,,https://vgg.bites.com.my/collections/groceries/products/mp-thai-chili-paste-114g,https://vgg.bites.com.my/collections/groceries
 Groceries,Msm Prai Caster Sugar 500G,500 g,3.15,,,,https://vgg.bites.com.my/collections/groceries/products/msm-prai-caster-sugar-500g,https://vgg.bites.com.my/collections/groceries
-Groceries,Msm Prai Coarse Sugar 1Kg,1 kg,2.85,,,,https://vgg.bites.com.my/collections/groceries/products/msm-prai-coarse-sugar-1kg,https://vgg.bites.com.my/collections/groceries
-Groceries,Msm Prai Fine Sugar 1Kg,1 kg,2.95,,,,https://vgg.bites.com.my/collections/groceries/products/msm-prai-fine-sugar-1kg,https://vgg.bites.com.my/collections/groceries
 Groceries,Msm Prai Icing Sugar 500G,500 g,3.00,,,,https://vgg.bites.com.my/collections/groceries/products/msm-prai-icing-sugar-500g,https://vgg.bites.com.my/collections/groceries
 Groceries,Msm Prai Soft Brown Sugar 500G,500 g,2.80,,,,https://vgg.bites.com.my/collections/groceries/products/msm-prai-soft-brown-sugar-500g,https://vgg.bites.com.my/collections/groceries
-Groceries,Munchy's Lexus Original Cookies 189G,189 g,6.95,,,,https://vgg.bites.com.my/collections/groceries/products/munchys-lexus-original-cookies-189g,https://vgg.bites.com.my/collections/groceries
 Groceries,Nandos Extra Extra Hot Peri-Peri Sauce 250Gm,250 g,19.05,,,,https://vgg.bites.com.my/collections/groceries/products/nandos-extra-extra-hot-peri-peri-sauce-250gm,https://vgg.bites.com.my/collections/groceries
 Groceries,Nandos Extra Hot Peri-Peri Sauce 125Gm,125 g,13.35,,,,https://vgg.bites.com.my/collections/groceries/products/nandos-extra-hot-peri-peri-sauce-125gm,https://vgg.bites.com.my/collections/groceries
 Groceries,Nandos Extra Hot Peri-Peri Sauce 250Gm,250 g,19.05,,,,https://vgg.bites.com.my/collections/groceries/products/nandos-extra-hot-peri-peri-sauce-250gm,https://vgg.bites.com.my/collections/groceries
@@ -2156,7 +2089,6 @@ Groceries,Nandos Garlic Peri-Peri Sauce 250Gm,250 g,19.05,,,,https://vgg.bites.c
 Groceries,Nandos Lemon & Herb Peri-Peri Sauce 250Gm,250 g,19.05,,,,https://vgg.bites.com.my/collections/groceries/products/nandos-lemon-herb-peri-peri-sauce-250gm,https://vgg.bites.com.my/collections/groceries
 Groceries,Nandos Medium Peri-Peri Sauce 250Gm,250 g,19.30,,,,https://vgg.bites.com.my/collections/groceries/products/nandos-medium-peri-peri-sauce-250gm,https://vgg.bites.com.my/collections/groceries
 Groceries,Nandos Meduim Peri-Peri Sauce 125Gm,125 g,13.35,,,,https://vgg.bites.com.my/collections/groceries/products/nandos-meduim-peri-peri-sauce-125gm,https://vgg.bites.com.my/collections/groceries
-Groceries,Natural Himalayan Salt Grinder 100G,100 g,12.05,,,,https://vgg.bites.com.my/collections/groceries/products/natural-himalayan-salt-grinder-100g,https://vgg.bites.com.my/collections/groceries
 Groceries,Naturel Blend Cooking Oil 1Kg,1 kg,14.90,,,,https://vgg.bites.com.my/collections/groceries/products/naturel-blend-cooking-oil-1kg,https://vgg.bites.com.my/collections/groceries
 Groceries,Naturel Canola Oil 1Kg,1 kg,14.70,,,,https://vgg.bites.com.my/collections/groceries/products/naturel-canola-oil-1kg,https://vgg.bites.com.my/collections/groceries
 Groceries,Naturel Canola Oil 3Kg,3 kg,36.80,,,,https://vgg.bites.com.my/collections/groceries/products/naturel-canola-oil-3kg,https://vgg.bites.com.my/collections/groceries
@@ -2175,7 +2107,6 @@ Groceries,Nescafe Classic 50G Btl,,10.30,,,,https://vgg.bites.com.my/collections
 Groceries,Nescafe Dolce Gusto Flat White 16S,16 pcs,33.10,,,,https://vgg.bites.com.my/collections/groceries/products/nescafe-dolce-gusto-flat-white-16s,https://vgg.bites.com.my/collections/groceries
 Groceries,Nescafe Gold Dark Latte 12*31G,,17.65,,,,https://vgg.bites.com.my/collections/groceries/products/nescafe-gold-dark-latte-12-31g,https://vgg.bites.com.my/collections/groceries
 Groceries,Nescafe Kopi O 15x16G,15 x 16 g,10.75,,,,https://vgg.bites.com.my/collections/groceries/products/nescafe-kopi-o-15sx16g,https://vgg.bites.com.my/collections/groceries
-Groceries,Nescafe Original Can 6X240Ml,6 x 240 ml,13.89,15.40,1.51,9.80,https://vgg.bites.com.my/collections/groceries/products/nescafe-original-can-6x240ml,https://vgg.bites.com.my/collections/groceries
 Groceries,Nestle Coffee-Mate Ndc Pouch 200G,200 g,5.10,,,,https://vgg.bites.com.my/collections/groceries/products/nestle-coffee-mate-ndc-pouch-200g,https://vgg.bites.com.my/collections/groceries
 Groceries,Nestle Coffeemate Pouch 450G,450 g,10.20,,,,https://vgg.bites.com.my/collections/groceries/products/nestle-coffeemate-pouch-450g,https://vgg.bites.com.my/collections/groceries
 Groceries,Nestle Cofmate Ndc 50X5G,50 x 5 g,10.40,,,,https://vgg.bites.com.my/collections/groceries/products/nestle-cofmate-ndc-50x5g,https://vgg.bites.com.my/collections/groceries
@@ -2199,8 +2130,6 @@ Groceries,Nestle Milo Cereal Bar Mp 4X23.5G,4x23.5g,9.00,,,,https://vgg.bites.co
 Groceries,Nestle Nestum 3In1 Original 14x28G,14 x 28 g,10.90,13.90,3.00,21.60,https://vgg.bites.com.my/collections/groceries/products/nestle-nestum-3in1-original-14sx28g,https://vgg.bites.com.my/collections/groceries
 Groceries,Nestle Nestum Honey Soft Pack 450G,450 g,11.30,,,,https://vgg.bites.com.my/collections/groceries/products/nestle-nestum-honey-soft-pack-450g,https://vgg.bites.com.my/collections/groceries
 Groceries,Nestle Omega+Acticol 1Kg,1 kg,45.90,48.90,3.00,6.10,https://vgg.bites.com.my/collections/groceries/products/nestle-omega-acticol-1kg,https://vgg.bites.com.my/collections/groceries
-Groceries,Nestle Trix Cereal 330G,330 g,12.90,,,,https://vgg.bites.com.my/collections/groceries/products/nestle-trix-cereal-330g,https://vgg.bites.com.my/collections/groceries
-Groceries,Nestum 3In1 Chocolate 14x28G,14 x 28 g,10.90,14.25,3.35,23.50,https://vgg.bites.com.my/collections/groceries/products/nestum-3in1-chocolate-14sx28g,https://vgg.bites.com.my/collections/groceries
 Groceries,Nestum All Fmly Ori 220G,220 g,6.20,,,,https://vgg.bites.com.my/collections/groceries/products/nestum-all-fmly-ori-220g,https://vgg.bites.com.my/collections/groceries
 Groceries,Neuvida High Oleic Acid Cooking Oil 2Kg,2 kg,38.20,,,,https://vgg.bites.com.my/collections/groceries/products/neuvida-high-oleic-acid-cooking-oil-2kg,https://vgg.bites.com.my/collections/groceries
 Groceries,Nutella Hazelnut Spread 200Gm,200 g,13.80,,,,https://vgg.bites.com.my/collections/groceries/products/nutella-hazelnut-spread-200gm,https://vgg.bites.com.my/collections/groceries
@@ -2211,9 +2140,7 @@ Groceries,Old Town 3In1 W/Cafe Cane Sugar 15x36G,15 x 36 g,21.00,,,,https://vgg.
 Groceries,Old Town 3In1 W/Cafe Classic 15x35G,15 x 35 g,21.00,,,,https://vgg.bites.com.my/collections/groceries/products/old-town-3in1-w-cafe-classic-15sx35g,https://vgg.bites.com.my/collections/groceries
 Groceries,Old Town 3In1 W/Cafe Extra Rich 15x35G,15 x 35 g,21.00,,,,https://vgg.bites.com.my/collections/groceries/products/old-town-3in1-w-cafe-extra-rich-15sx35g,https://vgg.bites.com.my/collections/groceries
 Groceries,Old Town 3In1 W/Cafe Hazelnut 15x35G,15 x 35 g,21.00,,,,https://vgg.bites.com.my/collections/groceries/products/old-town-3in1-w-cafe-hazelnut-15sx35g,https://vgg.bites.com.my/collections/groceries
-Groceries,Old Town Kopitiam Smooth Roast Less Sugar 15x25G,15 x 25 g,21.00,,,,https://vgg.bites.com.my/collections/groceries/products/old-town-kopitiam-smooth-roast-less-sugar-15sx25g,https://vgg.bites.com.my/collections/groceries
 Groceries,Old Town W/Cafe 2In1 Coffee&Creamer 15x25G,15 x 25 g,21.00,,,,https://vgg.bites.com.my/collections/groceries/products/old-town-w-cafe-2in1-coffee-creamer-15sx25g,https://vgg.bites.com.my/collections/groceries
-Groceries,Old Town White Coffee Salted Caramel 15x35G,15 x 35 g,21.00,,,,https://vgg.bites.com.my/collections/groceries/products/old-town-white-coffee-salted-caramel-15sx35g,https://vgg.bites.com.my/collections/groceries
 Groceries,Orihiro Konjak Jelly Apple & Grape 12*20G,,15.70,,,,https://vgg.bites.com.my/collections/groceries/products/orihiro-konjak-jelly-apple-grape-12-20g,https://vgg.bites.com.my/collections/groceries
 Groceries,Ovaltine Malted Milk 400,,14.90,,,,https://vgg.bites.com.my/collections/groceries/products/ovaltine-malted-milk-400,https://vgg.bites.com.my/collections/groceries
 Groceries,Oyoshi Honey Lemon Green Tea Pet 380Ml,380 ml,2.10,,,,https://vgg.bites.com.my/collections/groceries/products/oyoshi-honey-lemon-green-tea-pet-380ml,https://vgg.bites.com.my/collections/groceries
@@ -2240,16 +2167,10 @@ Groceries,Prego Mushroom Pasta Sauce 300G,300 g,6.40,,,,https://vgg.bites.com.my
 Groceries,Prego Mushroom Pasta Sauce 350G,350 g,8.60,,,,https://vgg.bites.com.my/collections/groceries/products/prego-mushroom-pasta-sauce-350g,https://vgg.bites.com.my/collections/groceries
 Groceries,Prego Traditional Pasta Sauce 300G,300 g,6.40,,,,https://vgg.bites.com.my/collections/groceries/products/prego-traditional-pasta-sauce-300g,https://vgg.bites.com.my/collections/groceries
 Groceries,Prego Traditional Pasta Sauce 350G,350 g,8.60,,,,https://vgg.bites.com.my/collections/groceries/products/prego-traditional-pasta-sauce-350g,https://vgg.bites.com.my/collections/groceries
-Groceries,Pristine Rolled Oats 750Gm,750 g,9.50,,,,https://vgg.bites.com.my/collections/groceries/products/pristine-rolled-oats-750gm,https://vgg.bites.com.my/collections/groceries
-Groceries,Quaker 3 In 1 Berry Burst 14's X 28G,28 g,11.69,12.75,1.06,8.30,https://vgg.bites.com.my/collections/groceries/products/quaker-3-in-1-berry-burst-14-s-x-28g,https://vgg.bites.com.my/collections/groceries
-Groceries,Quaker 3 In 1 Original 14's X 28G,28 g,11.69,12.75,1.06,8.30,https://vgg.bites.com.my/collections/groceries/products/quaker-3-in-1-original-14-s-x-28g,https://vgg.bites.com.my/collections/groceries
-Groceries,Quaker 3 In 1 Vanilla 14's X 28G,28 g,11.69,12.75,1.06,8.30,https://vgg.bites.com.my/collections/groceries/products/quaker-3-in-1-vanilla-14-s-x-28g,https://vgg.bites.com.my/collections/groceries
 Groceries,Quaker 3In1 Matcha Green Tea 12x28G,12 x 28 g,11.69,12.75,1.06,8.30,https://vgg.bites.com.my/collections/groceries/products/quaker-3in1-matcha-green-tea-12sx28g,https://vgg.bites.com.my/collections/groceries
 Groceries,Quaker Instant Oatmeal 1.2Kg,1.2 kg,14.29,15.15,0.86,5.70,https://vgg.bites.com.my/collections/groceries/products/quaker-instant-oatmeal-12kg,https://vgg.bites.com.my/collections/groceries
 Groceries,Quaker Instant Oatmeal 800G,800 g,10.85,,,,https://vgg.bites.com.my/collections/groceries/products/quaker-instant-oatmeal-800g,https://vgg.bites.com.my/collections/groceries
 Groceries,Quaker Quick Cook Oatmeal 300G,300 g,4.95,,,,https://vgg.bites.com.my/collections/groceries/products/quaker-quick-cook-oatmeal-300g,https://vgg.bites.com.my/collections/groceries
-Groceries,Quaker Quick Cook Oatmeal 800G,800 g,11.00,,,,https://vgg.bites.com.my/collections/groceries/products/quaker-quick-cook-oatmeal-800g,https://vgg.bites.com.my/collections/groceries
-Groceries,Quaker Whole Rolled Oats 800G,800 g,10.89,11.80,0.91,7.70,https://vgg.bites.com.my/collections/groceries/products/quaker-whole-rolled-oats-800g,https://vgg.bites.com.my/collections/groceries
 Groceries,Radiant Organic Rolled Oat 500G,500 g,10.90,,,,https://vgg.bites.com.my/collections/groceries/products/radiant-organic-rolled-oat-500g,https://vgg.bites.com.my/collections/groceries
 Groceries,Rasaku Coconut Milk 200Ml,200 ml,2.79,3.05,0.26,8.50,https://vgg.bites.com.my/collections/groceries/products/rasaku-coconut-milk-200ml,https://vgg.bites.com.my/collections/groceries
 Groceries,Red Eagle Cooking Oil 5Kg,5 kg,38.00,,,,https://vgg.bites.com.my/collections/groceries/products/red-eagle-cooking-oil-5kg,https://vgg.bites.com.my/collections/groceries
@@ -2257,7 +2178,6 @@ Groceries,Remedy Organic Kombucha Ginger Lemon 250Ml,250 ml,9.00,,,,https://vgg.
 Groceries,Ribena Blackcurrant 2L,2 liter,30.20,,,,https://vgg.bites.com.my/collections/groceries/products/ribena-blackcurrant-2l,https://vgg.bites.com.my/collections/groceries
 Groceries,Ribena Blackcurrant 850Ml,850 ml,22.20,,,,https://vgg.bites.com.my/collections/groceries/products/ribena-blackcurrant-850ml,https://vgg.bites.com.my/collections/groceries
 Groceries,Robinsons Squash Apple B/Currant Nas 1L,1 liter,13.90,,,,https://vgg.bites.com.my/collections/groceries/products/robinsons-squash-apple-b-currant-nas-1l,https://vgg.bites.com.my/collections/groceries
-Groceries,Sacla Classic Basil Pesto 190G,190 g,15.90,,,,https://vgg.bites.com.my/collections/groceries/products/sacla-classic-basil-pesto-190g,https://vgg.bites.com.my/collections/groceries
 Groceries,San Pellegrino Sparkling Water 75Cl,75cl,11.50,,,,https://vgg.bites.com.my/collections/groceries/products/san-pellegrino-sparkling-water-75cl,https://vgg.bites.com.my/collections/groceries
 Groceries,San Remo Bolognese & Mushroom Pasta Sauce 500Gm,500 g,13.70,,,,https://vgg.bites.com.my/collections/groceries/products/san-remo-bolognese-mushroom-pasta-sauce-500gm,https://vgg.bites.com.my/collections/groceries
 Groceries,San Remo Napolitana Sauce 500Gm,500 g,13.70,,,,https://vgg.bites.com.my/collections/groceries/products/san-remo-napolitana-sauce-500gm,https://vgg.bites.com.my/collections/groceries
@@ -2304,8 +2224,6 @@ Groceries,Star Colour True Blue 25Ml,25 ml,3.05,,,,https://vgg.bites.com.my/coll
 Groceries,Star Flavour Banana 25Ml,25 ml,3.05,,,,https://vgg.bites.com.my/collections/groceries/products/star-flavour-banana-25ml,https://vgg.bites.com.my/collections/groceries
 Groceries,Star Flavour Rose 25Ml,25 ml,3.05,,,,https://vgg.bites.com.my/collections/groceries/products/star-flavour-rose-25ml,https://vgg.bites.com.my/collections/groceries
 Groceries,Starbucks Dolce Gusto Americano 12S,12 pcs,33.10,,,,https://vgg.bites.com.my/collections/groceries/products/starbucks-dolce-gusto-americano-12s,https://vgg.bites.com.my/collections/groceries
-Groceries,Sunlico Sunflower Seed Oil 1Kg,1 kg,15.35,,,,https://vgg.bites.com.my/collections/groceries/products/sunlico-sunflower-seed-oil-1kg,https://vgg.bites.com.my/collections/groceries
-Groceries,Sunquick Mandarin 800Ml,800 ml,15.25,,,,https://vgg.bites.com.my/collections/groceries/products/sunquick-mandarin-800ml,https://vgg.bites.com.my/collections/groceries
 Groceries,Tabasco Garlic Pepper Sauce 60Ml,60 ml,10.45,,,,https://vgg.bites.com.my/collections/groceries/products/tabasco-garlic-pepper-sauce-60ml,https://vgg.bites.com.my/collections/groceries
 Groceries,Tabasco Habanero Sauce 60Ml,60 ml,16.95,,,,https://vgg.bites.com.my/collections/groceries/products/tabasco-habanero-sauce-60ml,https://vgg.bites.com.my/collections/groceries
 Groceries,Tae Pee Inst Tom Yum 113G,113 g,4.65,,,,https://vgg.bites.com.my/collections/groceries/products/tae-pee-inst-tom-yum-113g,https://vgg.bites.com.my/collections/groceries
@@ -2319,8 +2237,6 @@ Groceries,Tg Unsweetened Peanut Butter 340G,340 g,8.90,,,,https://vgg.bites.com.
 Groceries,Tiparos Distilled Vinegar 700Ml,700 ml,7.65,,,,https://vgg.bites.com.my/collections/groceries/products/tiparos-distilled-vinegar-700ml,https://vgg.bites.com.my/collections/groceries
 Groceries,Tiparos Fish Sauce 200Ml,200 ml,7.50,,,,https://vgg.bites.com.my/collections/groceries/products/tiparos-fish-sauce-200ml,https://vgg.bites.com.my/collections/groceries
 Groceries,Tiparos Fish Sauce 300Ml,300 ml,6.10,,,,https://vgg.bites.com.my/collections/groceries/products/tiparos-fish-sauce-300ml,https://vgg.bites.com.my/collections/groceries
-Groceries,Toh's Daily Chli Garlic-Extra Spicy 200G,200 g,23.19,24.40,1.21,5.00,https://vgg.bites.com.my/collections/groceries/products/toh-s-daily-chli-garlic-extra-spicy-200g,https://vgg.bites.com.my/collections/groceries
-Groceries,Toh's Daily Chli Garlic-Original 200G,200 g,23.19,24.40,1.21,5.00,https://vgg.bites.com.my/collections/groceries/products/toh-s-daily-chli-garlic-original-200g,https://vgg.bites.com.my/collections/groceries
 Groceries,Tropicana Twister Apple 355Ml,355 ml,2.50,,,,https://vgg.bites.com.my/collections/groceries/products/tropicana-twister-apple-355ml,https://vgg.bites.com.my/collections/groceries
 Groceries,Tropicana Twister Asst 2X1.5L,2x1.5 liter,12.50,,,,https://vgg.bites.com.my/collections/groceries/products/tropicana-twister-asst-2x1-5l,https://vgg.bites.com.my/collections/groceries
 Groceries,Tropicana Twister Orange 355Ml,355 ml,2.40,,,,https://vgg.bites.com.my/collections/groceries/products/tropicana-twister-orange-355ml,https://vgg.bites.com.my/collections/groceries
@@ -2328,10 +2244,6 @@ Groceries,Twinings Pure Peppermint 25X2G,25 x 2 g,28.15,,,,https://vgg.bites.com
 Groceries,V-Soy Golden Grain Uht 1L,1 liter,6.95,,,,https://vgg.bites.com.my/collections/groceries/products/v-soy-golden-grain-uht-1l,https://vgg.bites.com.my/collections/groceries
 Groceries,Van Houten Cocoa Powder Box 100G,100 g,11.85,,,,https://vgg.bites.com.my/collections/groceries/products/van-houten-cocoa-powder-box-100g,https://vgg.bites.com.my/collections/groceries
 Groceries,Van Houten Cocoa Powder Box 350G,350 g,34.75,,,,https://vgg.bites.com.my/collections/groceries/products/van-houten-cocoa-powder-box-350g,https://vgg.bites.com.my/collections/groceries
-Groceries,Vico Natural Coconut Water 1L,1 liter,10.05,,,,https://vgg.bites.com.my/collections/groceries/products/vico-natural-coconut-water-1l,https://vgg.bites.com.my/collections/groceries
-Groceries,Vico Pandan Flavor Coconut Water 1L,1 liter,10.05,,,,https://vgg.bites.com.my/collections/groceries/products/vico-pandan-flavor-coconut-water-1l,https://vgg.bites.com.my/collections/groceries
-Groceries,Vico Xiem Flavor Coconut Water 1L,1 liter,10.05,,,,https://vgg.bites.com.my/collections/groceries/products/vico-xiem-flavor-coconut-water-1l,https://vgg.bites.com.my/collections/groceries
-Groceries,Yogood Glow Parfait Muesli Nuts & Chia 320G,320 g,16.80,,,,https://vgg.bites.com.my/collections/groceries/products/yogood-glow-parfait-muesli-nuts-chia-320g,https://vgg.bites.com.my/collections/groceries
 Groceries,You.C1000 Lemon Drink 6X140Ml,6 x 140 ml,3.25,,,,https://vgg.bites.com.my/collections/groceries/products/you-c1000-lemon-drink-6x140ml,https://vgg.bites.com.my/collections/groceries
 Organics,Alce Nero Jam Blueberry 270G,270 g,27.50,,,,https://vgg.bites.com.my/collections/organics/products/alce-nero-jam-blueberry-270g,https://vgg.bites.com.my/collections/organics
 Organics,Alce Nero Org Aceto Balsamico Di Modena 250Ml,250 ml,16.50,,,,https://vgg.bites.com.my/collections/organics/products/alce-nero-org-aceto-balsamico-di-modena-250ml,https://vgg.bites.com.my/collections/organics
@@ -2618,10 +2530,8 @@ Pasta Rice Noodles,Bird Of Paradise Siam Wangi 5Kg,5 kg,26.00,,,,https://vgg.bit
 Pasta Rice Noodles,Black Bear 5 Grains Energy B.Rice Roll 170Gm,170 g,8.95,,,,https://vgg.bites.com.my/collections/pasta-rice-noodles/products/black-bear-5-grains-energy-b-rice-roll-170gm,https://vgg.bites.com.my/collections/pasta-rice-noodles
 Pasta Rice Noodles,Cap Lily Selaking Basmathi Cream 5Kg,5 kg,41.05,,,,https://vgg.bites.com.my/collections/pasta-rice-noodles/products/cap-lily-selaking-basmathi-cream-5kg,https://vgg.bites.com.my/collections/pasta-rice-noodles
 Pasta Rice Noodles,Cap Lily Selaking Basmathi Steamed 5Kg,5 kg,39.05,,,,https://vgg.bites.com.my/collections/pasta-rice-noodles/products/cap-lily-selaking-basmathi-steamed-5kg,https://vgg.bites.com.my/collections/pasta-rice-noodles
-Pasta Rice Noodles,Cap Rambutan Basmathi Pusa King 1121 2Kg,2 kg,22.35,,,,https://vgg.bites.com.my/collections/pasta-rice-noodles/products/cap-rambutan-basmathi-pusa-king-1121-2kg,https://vgg.bites.com.my/collections/pasta-rice-noodles
 Pasta Rice Noodles,Cap Rambutan Basmathi Pusa King 1121 5Kg,5 kg,48.50,,,,https://vgg.bites.com.my/collections/pasta-rice-noodles/products/cap-rambutan-basmathi-pusa-king-1121-5kg,https://vgg.bites.com.my/collections/pasta-rice-noodles
 Pasta Rice Noodles,Cap Rambutan Fragrant Rice 10Kg,10 kg,58.45,,,,https://vgg.bites.com.my/collections/pasta-rice-noodles/products/cap-rambutan-fragrant-rice-10kg,https://vgg.bites.com.my/collections/pasta-rice-noodles
-Pasta Rice Noodles,Cap Rambutan Pusa King Parboiled 1121 2Kg,2 kg,22.35,,,,https://vgg.bites.com.my/collections/pasta-rice-noodles/products/cap-rambutan-pusa-king-parboiled-1121-2kg,https://vgg.bites.com.my/collections/pasta-rice-noodles
 Pasta Rice Noodles,Cap Rambutan Tss Orange 5% 10Kg,10 kg,37.29,39.05,1.76,4.50,https://vgg.bites.com.my/collections/pasta-rice-noodles/products/cap-rambutan-tss-orange-5-10kg,https://vgg.bites.com.my/collections/pasta-rice-noodles
 Pasta Rice Noodles,Cap Rambutan Tss Orange 5% 5Kg,5 kg,20.15,,,,https://vgg.bites.com.my/collections/pasta-rice-noodles/products/cap-rambutan-tss-orange-5-5kg,https://vgg.bites.com.my/collections/pasta-rice-noodles
 Pasta Rice Noodles,De Cecco Capellini 9 500G,500 g,13.70,,,,https://vgg.bites.com.my/collections/pasta-rice-noodles/products/de-cecco-capellini-9-500g,https://vgg.bites.com.my/collections/pasta-rice-noodles
